@@ -1,0 +1,12 @@
+{
+ "date": "2026-11-28",
+ "run_at": "2026-11-28T17:44:21-08:00",
+ "window_from": "2026-11-27",
+ "window_to": "2026-11-28",
+ "title": "Quiet day",
+ "summary": "No new vulnerability, incident, capability or evaluator item was found for 27-28 November, which spans the US Thanksgiving holiday. Every evaluator and research index read showed its newest post before the window.",
+ "sources_note": "Read: AI Incident Database home page (newest record 1846, dated 23 November, already checked; no higher record listed); UK AISI blog (newest 23 November); METR blog (24 November); Irregular publications (26 November, already published); Apollo blog (19 November); Epoch AI blog (18 November); Redwood Research archive (17 November); FAR.AI blog and news (9 November); GitLab advisory mirror for LiteLLM (no per-item dates, nothing kept). Could not read: any github.com/advisories page (searches across the full term list returned only OSV, GitLab, Corgea and news mirrors, so GitHub advisories from 27-28 November may have been missed); AI Incident Database record 1847 or higher (no record page surfaced; checkpoint stays at 1846). Searched without an in-window result: Zenity, Noma, HiddenLayer, Unit 42, Wiz, US CAISI, Palisade, EU AI Office, Anthropic/OpenAI/Google threat reports, general AI-agent incident and AI cyber news. Not checked individually: Trail of Bits, Embrace The Red, Pillar, Invariant Labs, Mindgard, Lasso, Talos, Check Point, Tenable, Legit, Koi, Transluce, Nightingale Collective, CISA, Reuters, Wired, The Record, BleepingComputer, Dreadnode, Scale AI, Japan/Korea/Singapore AISIs, Vals AI, Cisco Foundation AI, SecureBio, AVERI, AI Evaluator Forum, Haize, Gray Swan, Lakera, Promptfoo, Patronus, AIUC, Goodfire, FLI, SaferAI, Frontier Model Forum, MLCommons, Partnership on AI, OECD, state legislatures.",
+ "backfill": false,
+ "aiid_checked_to": 1846,
+ "items": []
+}
