@@ -1,8 +1,26 @@
 {
- "updated": "2026-11-28",
- "run_at": "2026-11-28T17:44:21-08:00",
+ "updated": "2026-11-29",
+ "run_at": "2026-11-29T18:05:00-08:00",
  "items": 322,
  "runs": [
+  {
+   "date": "2026-11-29",
+   "run_at": "2026-11-29T18:05:00-08:00",
+   "window_from": "2026-11-28",
+   "window_to": "2026-11-29",
+   "title": "Quiet day",
+   "summary": "No new vulnerability, incident, capability or evaluator item was found for 28-29 November, the weekend after US Thanksgiving. Every evaluator and research index read showed its newest post before the window.",
+   "sources_note": "Read: AI Incident Database home page (newest record 1846, dated 23 November, already checked; no higher record listed); UK AISI blog (newest 23 November); METR research index (20 November); Irregular publications (26 November, already published); Apollo blog (19 November); Epoch AI blog (18 November); FAR.AI blog (9 November); Frontier Model Forum updates (one undated post, the Jailbreak Rating Framework for Frontier Cyber Threats, left out because its publication date could not be confirmed); GitHub advisories list pages (withdrawn-filtered view only, newest 8 September) and the n8n repository advisories page 1 (newest 14 October). Could not read: any individual github.com/advisories GHSA page (searches across the full term list returned only GitLab, OSV, Snyk and other mirrors, so GitHub advisories from 28-29 November may have been missed); AI Incident Database record 1847 or higher (no record page surfaced; checkpoint stays at 1846); NIST CAISI page (fetch refused). Searched without an in-window result, no page opened: Zenity, Noma, HiddenLayer, Pillar, Embrace The Red, Invariant Labs, Mindgard, Lasso, Unit 42, Wiz, Tenable, Check Point, Trail of Bits, Cisco Talos, Legit, Koi, Palisade, Transluce, EU AI Office, Anthropic/OpenAI/Google threat reports, model launches with cyber evaluations. Not checked individually: Nightingale Collective, CISA, Reuters, Wired, The Record, BleepingComputer, Redwood, Dreadnode, Scale AI, Japan/Korea/Singapore AISIs, Vals AI, Cisco Foundation AI, SecureBio, AVERI, AI Evaluator Forum, Haize, Gray Swan, Lakera, Promptfoo, Patronus, AIUC, Goodfire, FLI, SaferAI, MLCommons, Partnership on AI, OECD, state legislatures.",
+   "backfill": false,
+   "count": 0,
+   "by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "info": 0
+   }
+  },
   {
    "date": "2026-11-28",
    "run_at": "2026-11-28T17:44:21-08:00",
