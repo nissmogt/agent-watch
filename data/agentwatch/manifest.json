@@ -1,8 +1,26 @@
 {
- "updated": "2026-11-29",
- "run_at": "2026-11-29T18:05:00-08:00",
- "items": 322,
+ "updated": "2026-11-30",
+ "run_at": "2026-11-30T17:58:00-08:00",
+ "items": 323,
  "runs": [
+  {
+   "date": "2026-11-30",
+   "run_at": "2026-11-30T17:58:00-08:00",
+   "window_from": "2026-11-29",
+   "window_to": "2026-11-30",
+   "title": "UK AISI primer on AI being used to build AI",
+   "summary": "One item for 29-30 November: a UK AI Security Institute primer (info) on frontier developers using their own models to speed AI research, which restates its estimate that the doubling time of models' cyber-task horizon has shortened. No new vulnerability, incident or capability measurement was found in the window.",
+   "sources_note": "Read: UK AISI blog (newest 30 November, used; next 23 November); METR research index (20 November) and evals blog (24 November); Irregular publications (26 November); Epoch AI (18 November); Apollo blog (19 November); FAR.AI blog (9 November); NIST CAISI page (24 November); AI Incident Database home page and records 1850, 1852 and 1857 (records 1850-1857 are all dated 28 November, before the window, so none was added; 1850 and 1852 concern AI assistants and agents and were missed by the 29 November run because they had not surfaced then; records 1853-1856 were listed but not opened; checkpoint moves to 1857, the highest opened); a Corgea AI/MCP CVE roundup (newest 8 November). Could not read: any individual github.com/advisories GHSA page (searches returned only GitLab, OSV, NVD and other mirrors, so GitHub advisories from 29-30 November may have been missed). Searched without an in-window result, no page opened: Zenity, Noma, HiddenLayer, Unit 42, Embrace The Red, Tenable, Check Point, Koi, Legit, Palisade, Transluce, Dreadnode, Scale AI, Vals AI, Cisco Foundation AI, model launches with cyber evaluations, Anthropic threat reports. Not checked: Wiz, Trail of Bits, Pillar, Invariant Labs, Mindgard, Lasso, Cisco Talos, Japan/Korea/Singapore AISIs, Redwood, SecureBio, AVERI, AI Evaluator Forum, Haize, Gray Swan, Lakera, Promptfoo, Patronus, AIUC, Goodfire, EU AI Office, FLI, SaferAI, Frontier Model Forum, MLCommons, Partnership on AI, OECD, state legislatures, Reuters, Wired, The Record, BleepingComputer, CISA.",
+   "backfill": false,
+   "count": 1,
+   "by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "info": 1
+   }
+  },
   {
    "date": "2026-11-29",
    "run_at": "2026-11-29T18:05:00-08:00",
