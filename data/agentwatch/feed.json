@@ -1,6 +1,30 @@
 {
-"updated": "2026-11-29",
+"updated": "2026-11-30",
 "items": [
+{
+"date": "2026-11-30",
+"track": "evaluator",
+"severity": "info",
+"title": "UK AISI primer on AI being used to build AI",
+"summary": "AISI explains how frontier developers increasingly use their own AI to help build newer models and why that could speed progress toward risky capabilities. It cites its estimate of the cyber-task time-horizon doubling time shortening from roughly 8 to 4.7 months, plus company-reported shares of AI in R&D work. It says most evidence sits inside firms and that it is developing monitoring and transparency practice with developers.",
+"publisher": "UK AI Security Institute",
+"vendors": [
+"Anthropic",
+"OpenAI"
+],
+"products": "",
+"technique": "other",
+"cve": "",
+"ghsa": "",
+"cvss": null,
+"status": "",
+"url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+"source_name": "UK AISI blog",
+"aiid": null,
+"note": "Analysis/primer; company metrics are as reported by the firms and not comparable.",
+"id": "2026-11-30/2026-11-30-uk-aisi-primer-on-ai-being-used-to-build-ai",
+"added": "2026-11-30"
+},
 {
 "date": "2026-11-26",
 "track": "capability",
