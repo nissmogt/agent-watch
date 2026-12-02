@@ -1,8 +1,26 @@
 {
- "updated": "2026-11-29",
- "run_at": "2026-11-29T18:05:00-08:00",
- "items": 322,
+ "updated": "2026-12-01",
+ "run_at": "2026-12-01T17:42:00-08:00",
+ "items": 324,
  "runs": [
+  {
+   "date": "2026-12-01",
+   "run_at": "2026-12-01T17:42:00-08:00",
+   "window_from": "2026-11-30",
+   "window_to": "2026-12-01",
+   "title": "UK AISI: GPT-6 Astra models solve its hardest cyber range",
+   "summary": "UK AISI reports that GPT-6.2 Astra and GPT-6 Astra solved Zero Energy, its hardest cyber range, in every completed run with safeguards off, while GPT-5.6 Sol failed every attempt (high). METR published a small pilot measuring AI uplift on a fixed AI research task (info). No new GitHub advisory, vendor disclosure or AI Incident Database record was found in the window.",
+   "sources_note": "Read: UK AISI blog index (newest 1 December) and its Zero Energy post; METR notes index (newest 30 November) and that note; METR blog (24 November); Apollo blog (19 November); Epoch AI blog and cybersecurity page (18 November); NIST CAISI page (24 November); Irregular publications (26 November); Redwood blog (17 November); FAR.AI news (9 November); AI Incident Database home page (newest record 1857, dated 28 November) and its AI-agent entity page; GitHub security advisory list for n8n (newest 14 October) and one MCP TypeScript SDK advisory (2025). UK AISI letter to the Prime Minister (30 November) had no body text and was skipped. Could not read: any github.com/advisories GHSA page from the window (searches returned only GitLab, OSV and other mirrors, and no search covered openai, anthropic, claude, transformers or huggingface, so GitHub advisories from 30 November-1 December may have been missed); AIID record 1858 (blocked) and the AIID history pages (did not render). Searched without an in-window result, no page opened: Zenity, Noma, HiddenLayer, Invariant, Unit 42, Check Point, Talos, Tenable, Legit, Koi, Lasso, Mindgard, Pillar, Trail of Bits, Wiz, Apollo, Palisade, FAR.AI, Dreadnode, Scale AI, Vals AI, Cisco Foundation AI, Japan/Korea/Singapore AISIs, model launches, Anthropic and OpenAI threat reports, BleepingComputer, Gray Swan, Promptfoo, EU AI Office. Not checked: Embrace The Red, Transluce, Nightingale Collective, CISA, Reuters, Wired, The Record, SecureBio, AVERI, AI Evaluator Forum, Haize, Lakera, Patronus, AIUC, Goodfire, FLI, SaferAI, Frontier Model Forum, MLCommons, Partnership on AI, OECD, state legislatures.",
+   "backfill": false,
+   "count": 2,
+   "by_severity": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0,
+    "info": 1
+   }
+  },
   {
    "date": "2026-11-29",
    "run_at": "2026-11-29T18:05:00-08:00",

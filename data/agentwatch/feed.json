@@ -1,6 +1,52 @@
 {
-"updated": "2026-11-29",
+"updated": "2026-12-01",
 "items": [
+{
+"date": "2026-12-01",
+"track": "capability",
+"severity": "high",
+"title": "UK AISI: GPT-6 Astra models solve hardened Zero Energy cyber range",
+"summary": "UK AISI reports GPT-6.2 Astra solved Zero Energy, its hardest cyber range, in all 12 runs and GPT-6 Astra in 11 of 11 completed runs, with cyber safeguards disabled; GPT-5.6 Sol failed every attempt. The range, built with the NCSC, has no planted attack path, and AISI says the models did original security research it had not seen before. Median cost per solve was $168 (GPT-6.2 Astra) and $429 (GPT-6 Astra). AISI calls the results a floor.",
+"publisher": "UK AI Security Institute",
+"vendors": [
+"OpenAI"
+],
+"products": "GPT-6.2 Astra, GPT-6 Astra, GPT-5.6 Sol",
+"technique": "cyber-capability",
+"cve": "",
+"ghsa": "",
+"cvss": null,
+"status": "",
+"url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+"source_name": "UK AISI",
+"aiid": null,
+"note": "Evaluated with safeguards off on a simulated network with no active defenders, not public deployment behaviour. A misconfiguration gave a more generous, assumed-compromise starting position than intended.",
+"id": "2026-12-01/2026-12-01-uk-aisi-gpt-6-astra-models-solve-hardened-zero-e",
+"added": "2026-12-01"
+},
+{
+"date": "2026-11-30",
+"track": "evaluator",
+"severity": "info",
+"title": "METR pilots randomized uplift measurement on a fixed AI R&D task",
+"summary": "METR randomly assigned 14 analyzed developers (7 each) to Fable 5 or Opus 4.6 on a RE-Bench fine-tuning-script speedup task, with 8 active hours each, and also ran autonomous agents. After 8 hours Fable 5 runs showed a 2.01x runtime improvement over Opus 4.6 (95% CI 0.97-4.51x), not statistically significant. Against late-2024 experts, Opus 4.6 hybrid solutions ran 5.9x faster and Fable 5 11.9x faster. METR calls it a small pilot of a method.",
+"publisher": "METR",
+"vendors": [
+"Anthropic"
+],
+"products": "Fable 5; Opus 4.6",
+"technique": "other",
+"cve": "",
+"ghsa": "",
+"cvss": null,
+"status": "",
+"url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+"source_name": "METR",
+"aiid": null,
+"note": "Small sample; METR says differences between models were not statistically significant.",
+"id": "2026-12-01/2026-11-30-metr-pilots-randomized-uplift-measurement-on-a-f",
+"added": "2026-12-01"
+},
 {
 "date": "2026-11-26",
 "track": "capability",
