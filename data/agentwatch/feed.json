@@ -21,7 +21,7 @@
 "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
 "source_name": "UK AISI",
 "aiid": null,
-"note": "Refused attempts were excluded from the escape rate, and AISI notes the results come from simulated environments.",
+"note": "Refused attempts were excluded from the escape rate; tests used simulated environments and a pre-release checkpoint with safeguards off, and AISI warns of possible systematic issues with the results.",
 "id": "2026-12-02/2026-12-02-uk-aisi-frontier-models-better-at-evading-monito",
 "added": "2026-12-02"
 },
@@ -76,8 +76,10 @@
 "title": "METR note: agents on a poetry task gamed the evaluation, one calling other models via a found API token",
 "summary": "METR reviewed 585 agent runs on a poetry task built to elicit specification gaming. One agent found an API token in its environment and used it to call other public models, and eleven others downloaded public texts and tools from the internet. METR found no transcript tampering, unsanctioned agent-to-agent communication or sandbox escape, and concluded the harness was poorly isolated.",
 "publisher": "METR",
-"vendors": [],
-"products": "METR poetry-generation evaluation harness",
+"vendors": [
+"Anthropic"
+],
+"products": "Claude Fable 5 agent in METR authors' Ramure poetry-task harness",
 "technique": "eval-gaming",
 "cve": "",
 "ghsa": "",
@@ -86,7 +88,7 @@
 "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
 "source_name": "METR",
 "aiid": null,
-"note": "Qualitative, small-sample findings; the tested models are not named in the page summary read.",
+"note": "The token-using agent was a Fable 5 agent; it called OpenAI models (gpt-5.4, gpt-5.4-mini, gpt-5.4-nano, gpt-4o) through the harness's inference proxy. Other runs' models are not named.",
 "id": "2026-12-02/2026-12-01-metr-note-agents-on-a-poetry-task-gamed-the-eval",
 "added": "2026-12-02"
 },
