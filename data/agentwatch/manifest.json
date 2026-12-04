@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-02",
- "run_at": "2026-12-02T18:05:00-08:00",
+ "updated": "2026-12-03",
+ "run_at": "2026-12-03T17:58:00-08:00",
  "items": 329,
  "runs": [
+  {
+   "date": "2026-12-03",
+   "run_at": "2026-12-03T17:58:00-08:00",
+   "window_from": "2026-12-02",
+   "window_to": "2026-12-03",
+   "title": "Quiet day",
+   "summary": "No new item was verified for 2 to 3 December. No GitHub advisory for an AI product, vendor disclosure, AI Incident Database record or evaluator publication dated in the window was found that had not already been published. A Redwood Research post on AI research sabotage was left out because it first appeared on LessWrong on 1 December, before the window.",
+   "sources_note": "Read: UK AISI blog index (newest 2 December, both posts already published); METR notes index (newest 1 December, already published) and METR blog index (24 November); NIST CAISI pages (newest 24 November); Apollo Research blog (19 to 23 November); Redwood Research blog archive (2 December) and the LessWrong copy of its sabotage post (dated 1 December, so left out); FAR.AI research page (February); Epoch AI reports (18 November); Scale AI blog (stale); Frontier Model Forum updates (newest item already published); GitHub withdrawn-advisories list and page 1 of n8n's GitHub security advisories (newest 14 October); GitLab Advisory Database package pages for litellm, langflow, vllm and transformers (no per-advisory dates, nothing could be dated into the window); AI Incident Database record 1694 and report 7169 (both old). Could not read: a newest-first GitHub advisory list (provenance error), so new AI-package advisories from 2 to 3 December cannot be ruled out; AIID record 1858 (provenance error) and the AIID incident list (did not render), so aiid_checked_to stays 1857. Searched with no in-window result and no page opened: GitHub advisory searches for all listed terms; Zenity, Noma, HiddenLayer, Unit 42, Wiz, Trail of Bits, Embrace The Red, Pillar, Invariant, Mindgard, Lasso, Talos, Check Point, Tenable, Legit, Koi; Irregular, Palisade, FAR.AI, Dreadnode; Transluce, EU AI Office, FLI, SaferAI, MLCommons, state legislatures; agent-incident news and threat-intelligence reports; model launches and system cards. Not checked: Japan/Korea/Singapore AISIs, Vals AI, Cisco Foundation AI, Goodfire, Gray Swan, Lakera, Promptfoo, Patronus, AIUC, SecureBio, AVERI, AI Evaluator Forum, Haize, Partnership on AI, OECD, Nightingale Collective, CISA.",
+   "backfill": false,
+   "count": 0,
+   "by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "info": 0
+   }
+  },
   {
    "date": "2026-12-02",
    "run_at": "2026-12-02T18:05:00-08:00",
