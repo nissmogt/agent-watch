@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-03",
- "run_at": "2026-12-03T17:58:00-08:00",
+ "updated": "2026-12-04",
+ "run_at": "2026-12-04T18:05:00-08:00",
  "items": 329,
  "runs": [
+  {
+   "date": "2026-12-04",
+   "run_at": "2026-12-04T18:05:00-08:00",
+   "window_from": "2026-12-03",
+   "window_to": "2026-12-04",
+   "title": "Quiet day",
+   "summary": "No new item was verified for 3 to 4 December. AI Incident Database records 1858 to 1868 were opened; none qualified, and record 1861 (an AI-described phishing campaign at Georgetown) was left out because its reports date to 2 December and the AI role is only asserted. An Epoch AI data insight on human detection of AI images was left out as outside the feed's scope.",
+   "sources_note": "Read: AI Incident Database records 1858 to 1863, 1867 and 1868, the AIID home page and report 7169; UK AISI blog index (newest 2 December, already covered); METR blog and research indexes (newest 24 and 20 November); Apollo Research blog (19 November); Redwood Research blog archive (2 December); Epoch AI publications index (3 December data insight on AI-image detection, out of scope); FAR.AI news index (9 November); Irregular publications index (26 November); NIST CAISI research blog (March) and its GLM-5.3 assessment page (September); NCSC blog on AI offensive cyber capability (1 December, before the window); Frontier Model Forum updates (one undated post, left out); corgea advisory roundup (6 November) and a Cloud Security Alliance daily (30 November). Could not read: any github.com/advisories page, because searches returned only mirrors (GitLab, osv.dev, corgea), so new AI-package GitHub advisories from 3 to 4 December cannot be ruled out; AIID record 1869 (site shell only) and the AIID incident list (did not render). Searched with no in-window result and no page opened: Zenity, Noma, HiddenLayer, Unit 42, Embrace The Red, Trail of Bits, Wiz, Check Point; Anthropic, OpenAI and Google threat reports, BleepingComputer, Reuters, Wired, The Record; Palisade, Transluce, Vals AI, AVERI, AI Evaluator Forum, EU AI Office, MLCommons, FLI, OECD, Gray Swan, Haize, Goodfire; model launches and system cards. Not checked: Pillar, Invariant Labs, Mindgard, Lasso, Cisco Talos, Tenable, Legit Security, Koi, Dreadnode, Scale AI, Cisco Foundation AI, Japan/Korea/Singapore AISIs, Lakera, Promptfoo, Patronus, AIUC, SecureBio, SaferAI, Partnership on AI, state legislatures, METR incident reports, Nightingale Collective, CISA.",
+   "backfill": false,
+   "count": 0,
+   "by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "info": 0
+   }
+  },
   {
    "date": "2026-12-03",
    "run_at": "2026-12-03T17:58:00-08:00",
