@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-04",
- "run_at": "2026-12-04T18:05:00-08:00",
+ "updated": "2026-12-05",
+ "run_at": "2026-12-05T17:56:00-08:00",
  "items": 329,
  "runs": [
+  {
+   "date": "2026-12-05",
+   "run_at": "2026-12-05T17:56:00-08:00",
+   "window_from": "2026-12-04",
+   "window_to": "2026-12-05",
+   "title": "Quiet day",
+   "summary": "No new item was verified for 4 to 5 December. No AI-package advisory, vendor disclosure, qualifying AI Incident Database record or evaluator publication first dated in the window was found. The newest posts on the evaluator indexes read (UK AISI, Redwood, Epoch AI, Apollo) date from 2 or 3 December, before the window.",
+   "sources_note": "Read: GitLab Advisory Database pages for the pypi mcp package, a vLLM advisory and a LiteLLM advisory (both October); Corgea weekly CVE briefing (early November); a Cloud Security Alliance daily (3 December); HiddenLayer Innovation Hub (September); Trail of Bits blog (1 December, cryptography); Tenable research advisories (24 November); Mindgard disclosures (10 November); Lasso vulnerability database (18 October); AI Incident Database home page (newest records dated 3 December, none above 1868 listed); UK AISI blog index (2 December); METR blog and research indexes (24 and 20 November); Apollo Research blog and science index (19 November and 3 December); NIST CAISI research blog (March); Redwood Research blog archive (2 December); FAR.AI blog (9 November); Epoch AI listings (3 December); Vals AI cyber benchmark page (19 November); Cisco Sec-ACE post (2 December); NCSC blog (1 December); Promptfoo blog (March); Irregular news index (14 October); Frontier Model Forum updates (one undated item, left out). Could not read: any github.com/advisories page, because searches returned only GitLab, OSV, NVD and Snyk mirrors, so new GitHub advisories for AI packages from 4 to 5 December cannot be ruled out; any AI Incident Database record above 1868 (searches for 1869 and 1870 returned no record page, and the incident list showed only a loading placeholder); Palisade research page and Goodfire blog (fetch refused). Searched with no in-window result and no page opened: OSV, NVD, Snyk, huntr; Zenity, Noma, Pillar, Unit 42, Wiz, Embrace The Red, Check Point, JFrog, Cisco Talos, Koi, Invariant Labs, Straiker, Legit Security, Aim Security, Protect AI; OECD AIM, AIAAIC, MITRE ATLAS, AVID; BleepingComputer, The Hacker News, Google threat intelligence; arXiv; OpenAI, Anthropic, Google, xAI and Meta release pages; Transluce, AVERI, AI Evaluator Forum, Gray Swan, Haize, Lakera, Patronus, AIUC, Scale AI, SecureBio, FLI, SaferAI, MLCommons, Partnership on AI, OECD, OWASP GenAI, EU AI Office, state legislatures, Dreadnode. Not checked: Japan, Korea and Singapore AISIs; the own pages of Anthropic, OpenAI and Microsoft threat reports, Nightingale Collective, CISA, Reuters, Wired, The Record, SecurityWeek and 404 Media.",
+   "backfill": false,
+   "count": 0,
+   "by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "info": 0
+   }
+  },
   {
    "date": "2026-12-04",
    "run_at": "2026-12-04T18:05:00-08:00",
