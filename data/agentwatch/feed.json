@@ -1,6 +1,30 @@
 {
-"updated": "2026-12-05",
+"updated": "2026-12-06",
 "items": [
+{
+"date": "2026-12-05",
+"track": "evaluator",
+"severity": "info",
+"title": "METR note: OpenAI perplexity trend break not visible in agentic capability indices",
+"summary": "A METR research note finds a sharp late-2025 trend break in OpenAI base-model log-perplexity that does not show up in the ECI and MCI capability measures. The authors propose that models differ in how well they use many output tokens; a three-parameter fit on 15 OpenAI models predicted later models with RMSE 2.7 ECI points versus 7.7 for a time-trend baseline. Anthropic's pretraining loss shows a weaker break.",
+"publisher": "METR",
+"vendors": [
+"OpenAI",
+"Anthropic"
+],
+"products": "",
+"technique": "other",
+"cve": "",
+"ghsa": "",
+"cvss": null,
+"status": "",
+"url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+"source_name": "METR",
+"aiid": null,
+"note": "Research note, not an official METR post.",
+"id": "2026-12-06/2026-12-05-metr-note-openai-perplexity-trend-break-not-visi",
+"added": "2026-12-06"
+},
 {
 "date": "2026-12-02",
 "track": "capability",

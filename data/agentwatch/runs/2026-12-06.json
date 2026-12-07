@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-06",
+ "run_at": "2026-12-06T17:58:00-08:00",
+ "window_from": "2026-12-05",
+ "window_to": "2026-12-06",
+ "title": "METR links OpenAI perplexity trend break to output-token use",
+ "summary": "One info-level item for 5 to 6 December: a METR research note proposing that OpenAI's late-2025 log-perplexity trend break is missing from agentic capability indices because models differ in how well they use output tokens. No AI-package advisory, vendor disclosure, qualifying AI Incident Database record or capability measurement first dated in the window was found.",
+ "sources_note": "Read: METR notes index (5 December); UK AISI blog index (2 December); Redwood archive (2 December); Epoch AI listings (3 December); Apollo blog (19 November); Irregular research (26 November); Dreadnode research (2 November); Vals AI cyber benchmark (21 November); Cisco Foundation AI tag page (June); FAR.AI, NIST CAISI and Promptfoo indexes (stale stored copies); GitHub Advisory Database list (stored copy from 29 October only); GitLab Advisory Database pages for LiteLLM, vLLM, MLflow, LangGraph, Langflow, Open WebUI, Gradio, Ollama and LlamaIndex (newest opened advisories late October); Mindgard (10 November), Lasso (18 October), Straiker (17 November), Wiz (25 November) and Trail of Bits (1 December) research pages; Cloud Security Alliance dailies for 4 and 5 December; AI Incident Database home page and record 1869 (an impersonation scam, out of scope); one OECD AIM incident page (October). Could not read: any live github.com/advisories page or GHSA advisory dated in the window, so new GitHub advisories for 5 to 6 December cannot be ruled out; Goodfire research page (fetch refused); Koi blog (off-site redirect); Unit 42 tag page (no listing). Searched only, no in-window result: OSV, NVD, Snyk, huntr, langchain, MCP, n8n, ComfyUI and transformers advisories; Zenity, Noma, HiddenLayer, Embrace The Red, Pillar, Invariant Labs, Cisco Talos, Check Point, Tenable, Legit Security, JFrog, Protect AI, Aim Security; AIAAIC, MITRE ATLAS, AVID; Anthropic, OpenAI and Google threat reports; BleepingComputer, The Hacker News, Help Net Security, The Register; Palisade, Transluce, Gray Swan, Lakera, Patronus, EU AI Office, FLI, MLCommons, Partnership on AI; Scale AI, Japan, Korea and Singapore AISIs; model launch pages; arXiv. Not checked: AI Evaluator Forum, AVERI, Haize, SecureBio, AIUC, SaferAI, OECD policy pages, OWASP GenAI, state legislatures, Microsoft Threat Intelligence, Nightingale Collective, CISA, Reuters, Wired, The Record, SecurityWeek, 404 Media.",
+ "backfill": false,
+ "aiid_checked_to": 1869,
+ "items": [
+  {
+   "date": "2026-12-05",
+   "track": "evaluator",
+   "severity": "info",
+   "title": "METR note: OpenAI perplexity trend break not visible in agentic capability indices",
+   "summary": "A METR research note finds a sharp late-2025 trend break in OpenAI base-model log-perplexity that does not show up in the ECI and MCI capability measures. The authors propose that models differ in how well they use many output tokens; a three-parameter fit on 15 OpenAI models predicted later models with RMSE 2.7 ECI points versus 7.7 for a time-trend baseline. Anthropic's pretraining loss shows a weaker break.",
+   "publisher": "METR",
+   "vendors": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "products": "",
+   "technique": "other",
+   "cve": "",
+   "ghsa": "",
+   "cvss": null,
+   "status": "",
+   "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+   "source_name": "METR",
+   "aiid": null,
+   "note": "Research note, not an official METR post."
+  }
+ ]
+}
