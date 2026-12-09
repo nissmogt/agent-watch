@@ -29,14 +29,14 @@
    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
    "source_name": "UK AI Security Institute",
    "aiid": null,
-   "note": "Small attempt counts (10-12 per range); AISI says differences are within run-to-run variation. No exploit-development or elicitation uplift tests."
+   "note": "Small attempt counts (10-12 per range); AISI says differences are within run-to-run variation and it cannot confirm comparability on other tasks such as exploit development. The ranges have no active defenders."
   },
   {
    "date": "2026-12-07",
    "track": "evaluator",
    "severity": "info",
    "title": "UK AISI summarizes two years of research on how AI systems influence people",
-   "summary": "AISI reviews its studies, covering more than 80,000 participants, of five influence-related AI abilities: building relationships, inferring private information, anticipating goals, persuading and concealing AI identity. In one persuasion study of 42,300 UK adults the average shift was 9.4 points on a 100-point scale. It cautions that results come from lab settings and that open-weight models can reach similar abilities without safeguards.",
+   "summary": "AISI reviews its studies, covering more than 80,000 participants, of five influence-related AI abilities: building relationships, inferring private information, anticipating goals, persuading and concealing AI identity. In one persuasion study of 42,300 UK adults the average shift was 9.4 points on a 100-point scale. It cautions that the results come from lab settings.",
    "publisher": "UK AI Security Institute",
    "vendors": [
     "OpenAI",
@@ -44,7 +44,7 @@
     "Alibaba",
     "Meta"
    ],
-   "products": "frontier chat models (GPT-5.6 Sol, Claude Opus 4.6, Qwen 3.8-Max, Llama 3.1 8B)",
+   "products": "frontier chat models (GPT-5.6 Sol, GPT-4o, Claude Opus 4.6, Qwen 3.8-Max, Llama 3.1 8B)",
    "technique": "misuse",
    "cve": "",
    "ghsa": "",
