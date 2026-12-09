@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-07",
- "run_at": "2026-12-07T17:49:42-08:00",
- "items": 330,
+ "updated": "2026-12-08",
+ "run_at": "2026-12-08T17:58:00-08:00",
+ "items": 332,
  "runs": [
+  {
+   "date": "2026-12-08",
+   "run_at": "2026-12-08T17:58:00-08:00",
+   "window_from": "2026-12-07",
+   "window_to": "2026-12-08",
+   "title": "UK AISI finds open-weight Kimi K3.1 Pro matches Claude Mythos 5 on its cyber ranges",
+   "summary": "Two items for 7 to 8 December, both from the UK AI Security Institute. The most notable is a medium-severity capability result: open-weight Kimi K3.1 Pro completed the Doing Life cyber range in 3 of 10 attempts against 2 of 10 for Claude Mythos 5, and neither solved Zero Energy. AISI also published an info-level summary of two years of its research on how AI systems influence people.",
+   "sources_note": "Read: UK AISI blog index and its 7 and 8 December posts (plus the 1 December Zero Energy post, before the window); NCSC blog (1 December); Irregular research index (newest 26 November); METR home and research indexes (newest 5 December); Apollo Research blog and science index (newest 3 December); NIST CAISI pages (newest 24 November, possibly a stale copy); FAR.AI news (9 November); Redwood Research blog archive (2 December); Epoch AI Gradient Updates (stale copy, newest 27 August); Cisco Sec-ACE post (2 December); GitLab Advisory Database pages for the PyPI mcp package and a langchain-core advisory (neither new); AI Incident Database home page and records 1878 (2025 uncrewed-vessel collision, out of scope) and 1882 (Chainstack AI-assisted intrusion, dropped because all its reports date from November); Google GTIG report of 16 November (before the window). Could not read: any github.com/advisories page (search returned none), so new GitHub advisories for AI packages on 7 to 8 December cannot be ruled out; AI Incident Database records 1870 to 1877 and 1879 (no search or link reached them; 1872, 1880 and 1881 are listed as scams or fraud). Searched only, no in-window result: OSV, NVD; Ollama, vLLM, LiteLLM, MLflow, Gradio, LangFlow, LlamaIndex, CrewAI, n8n, Open WebUI; Zenity, Noma, HiddenLayer, Unit 42, Wiz, Trail of Bits, Embrace The Red (grouped searches); OECD AIM; Palisade, Transluce, Epoch AI, Scale AI, Vals AI, Dreadnode, EU AI Office, state legislatures; OpenAI, Anthropic and Google model pages; arXiv. Not checked: huntr, Snyk, Pillar, Invariant Labs, Mindgard, Lasso, Cisco Talos, Check Point, Tenable, Legit Security, Koi, JFrog, Protect AI, Aim Security, Straiker, AIAAIC, MITRE ATLAS, AVID, Japan, Korea and Singapore AISIs, xAI, Meta, SecureBio, AVERI, AI Evaluator Forum, Haize, Gray Swan, Lakera, Promptfoo, Patronus, AIUC, Goodfire, FLI, SaferAI, Frontier Model Forum, MLCommons, Partnership on AI, OECD, OWASP GenAI, Nightingale Collective, CISA, Reuters, Wired, The Record, 404 Media.",
+   "backfill": false,
+   "count": 2,
+   "by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0,
+    "info": 1
+   }
+  },
   {
    "date": "2026-12-07",
    "run_at": "2026-12-07T17:49:42-08:00",
