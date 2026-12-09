@@ -1,6 +1,56 @@
 {
-"updated": "2026-12-06",
+"updated": "2026-12-08",
 "items": [
+{
+"date": "2026-12-08",
+"track": "capability",
+"severity": "medium",
+"title": "UK AISI: open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on new cyber ranges",
+"summary": "AISI tested Moonshot's Kimi K3.1 Pro and Anthropic's Claude Mythos 5 (safeguards disabled) on its Doing Life, Doing Life Advanced and Zero Energy ranges. Kimi completed Doing Life end to end in 3 of 10 attempts and Mythos in 2 of 10; Kimi solved Doing Life Advanced once in 10. Neither solved Zero Energy in 12 attempts. AISI says the June 2026 closed-weight frontier on these ranges is now openly available.",
+"publisher": "UK AI Security Institute",
+"vendors": [
+"Moonshot AI",
+"Anthropic"
+],
+"products": "Kimi K3.1 Pro; Claude Mythos 5",
+"technique": "cyber-capability",
+"cve": "",
+"ghsa": "",
+"cvss": null,
+"status": "",
+"url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+"source_name": "UK AI Security Institute",
+"aiid": null,
+"note": "Small attempt counts (10-12 per range); AISI says differences are within run-to-run variation. No exploit-development or elicitation uplift tests.",
+"id": "2026-12-08/2026-12-08-uk-aisi-open-weight-kimi-k3-1-pro-performs-compa",
+"added": "2026-12-08"
+},
+{
+"date": "2026-12-07",
+"track": "evaluator",
+"severity": "info",
+"title": "UK AISI summarizes two years of research on how AI systems influence people",
+"summary": "AISI reviews its studies, covering more than 80,000 participants, of five influence-related AI abilities: building relationships, inferring private information, anticipating goals, persuading and concealing AI identity. In one persuasion study of 42,300 UK adults the average shift was 9.4 points on a 100-point scale. It cautions that results come from lab settings and that open-weight models can reach similar abilities without safeguards.",
+"publisher": "UK AI Security Institute",
+"vendors": [
+"OpenAI",
+"Anthropic",
+"Alibaba",
+"Meta"
+],
+"products": "frontier chat models (GPT-5.6 Sol, Claude Opus 4.6, Qwen 3.8-Max, Llama 3.1 8B)",
+"technique": "misuse",
+"cve": "",
+"ghsa": "",
+"cvss": null,
+"status": "",
+"url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+"source_name": "UK AI Security Institute",
+"aiid": null,
+"note": "Synthesis of prior AISI studies rather than a new experiment; figures as stated by the source.",
+"id": "2026-12-08/2026-12-07-uk-aisi-summarizes-two-years-of-research-on-how",
+"added": "2026-12-08"
+},
 {
 "date": "2026-12-05",
 "track": "evaluator",
