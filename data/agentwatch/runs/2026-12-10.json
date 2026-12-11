@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-10",
+ "run_at": "2026-12-10T18:05:00-08:00",
+ "window_from": "2026-12-09",
+ "window_to": "2026-12-10",
+ "title": "UK AISI publishes first draft technical best practices for frontier AI developers",
+ "summary": "Two info-level evaluator items for 9 to 10 December and no new vulnerability, incident or capability items. The UK AI Security Institute released draft best practices on monitoring, transparency about AI R&D automation, and risk documentation, and Apollo Research described its Scheming Assessments program of evaluations embedded inside AI developers.",
+ "sources_note": "Read: AI Incident Database home page and records 1883 and 1885 (records 1881 to 1885 all created 7 or 8 December; 1883 is fraud by people and 1885 a chatbot-advice case, both out of scope; no record above 1885 listed); GitLab Advisory Database package lists for PyPI litellm, mcp, langgraph and vllm (no per-advisory dates) and the langgraph CVE-2026-118667 page (28 October); a GitHub advisories list page (cached, newest August 2026); CSA CISO daily brief of 8 December; Mindgard disclosures (newest 10 November); Pillar Security and HiddenLayer research pages (undated); Trail of Bits and Wiz research pages (in-window posts on orjson and an ASP.NET flaw, not AI products); UK AISI blog (newest 10 December); Apollo Research blog (9 December); METR notes and home page (5 December); Redwood (2 December); Epoch AI (10 December, not in scope); NIST CAISI (24 November); Irregular (26 November); Frontier Model Forum updates (undated); FLI AI Safety Index (July). Could not read: no github.com/advisories/GHSA page dated in the window came back from any search, so new GitHub advisories for AI packages on 9 to 10 December cannot be ruled out; the Vals AI benchmark page (fetch refused); the AIID list views (load client-side). Searched only, no in-window result: OSV, NVD, Snyk, huntr; Zenity, Noma, Unit 42, Embrace The Red, Check Point, Cisco Talos, Tenable, Legit Security, Koi, JFrog, Lasso, Straiker, Aim Security, Protect AI, Invariant Labs (mostly grouped searches); AIAAIC, OECD AIM, MITRE ATLAS, AVID; Anthropic, OpenAI and Google threat reports, Microsoft Threat Intelligence, BleepingComputer, The Hacker News, SecurityWeek, The Record, Wired, Reuters, 404 Media, CISA, Transluce; Palisade, FAR.AI, Dreadnode, Scale AI, Goodfire, Haize, Gray Swan, Lakera, Promptfoo, AIUC, AI Evaluator Forum, AVERI, SecureBio, MLCommons, Partnership on AI, OWASP GenAI, EU AI Office, SaferAI, state legislatures; OpenAI, Anthropic, Google, xAI and Meta model pages; arXiv. Not checked: Japan, Korea and Singapore AISIs; Nightingale Collective returned nothing; Patronus, OECD and evaluator-side Zenity, HiddenLayer, Noma, Mindgard and Lasso had no dedicated evaluator search.",
+ "backfill": false,
+ "aiid_checked_to": 1885,
+ "items": [
+  {
+   "date": "2026-12-09",
+   "track": "evaluator",
+   "severity": "info",
+   "title": "Apollo Research sets out its Scheming Assessments program for embedded evaluations",
+   "summary": "Apollo describes a program of evaluations run from inside AI developers to detect scheming, with five parts: training-run, evaluation, oversight and method assessments, plus incident investigations. It has reorganized into embedded, applied-research and fundamental-research teams and says most staff now work on the program. The post stresses that the field is early and that negative results are hard to interpret.",
+   "publisher": "Apollo Research",
+   "vendors": [],
+   "products": "",
+   "technique": "other",
+   "cve": "",
+   "ghsa": "",
+   "cvss": null,
+   "status": "",
+   "url": "https://www.apolloresearch.ai/blog/scheming-assessments",
+   "source_name": "Apollo Research",
+   "aiid": null,
+   "note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "track": "evaluator",
+   "severity": "info",
+   "title": "UK AISI publishes first drafts of three technical best practices for frontier AI developers",
+   "summary": "The UK AI Security Institute released first versions of best practices on monitoring (showing harmful AI activity would be detected, even if the system evaded it), transparency on AI R&D automation and speed of progress, and risk documentation with independent review and a named senior risk owner. AISI calls them drafts for discussion that support existing commitments and do not certify a developer as safe.",
+   "publisher": "UK AI Security Institute",
+   "vendors": [],
+   "products": "",
+   "technique": "other",
+   "cve": "",
+   "ghsa": "",
+   "cvss": null,
+   "status": "",
+   "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+   "source_name": "UK AI Security Institute",
+   "aiid": null,
+   "note": ""
+  }
+ ]
+}
