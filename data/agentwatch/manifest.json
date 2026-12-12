@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-10",
- "run_at": "2026-12-10T18:05:00-08:00",
- "items": 334,
+ "updated": "2026-12-11",
+ "run_at": "2026-12-11T18:10:00-08:00",
+ "items": 343,
  "runs": [
+  {
+   "date": "2026-12-11",
+   "run_at": "2026-12-11T18:10:00-08:00",
+   "window_from": "2026-12-10",
+   "window_to": "2026-12-11",
+   "title": "Critical cross-tenant access flaw in Kubeflow Model Registry",
+   "summary": "Eight AI-tooling advisories published on 11 December, led by a CVSS 9.9 Kubeflow Model Registry policy flaw that lets pods in other namespaces read or change another tenant's models, plus high-severity flaws in the CircleCI MCP server, FrontMCP, the OpenA2A AIM SDK and Braintrust's Claude Agent SDK instrumentation. The AI Incident Database also logged reported AI-assisted attacks that took state unemployment insurance portals offline. No new capability or evaluator items.",
+   "sources_note": "Read: AI Incident Database home page and records 1888 and 1890 (1887, 1889 and 1891 seen only in the home-page listing and out of scope; 1886 and anything above 1891 not reachable by search); Corgea advisory pages for the eight GitHub repository advisories published, plus Corgea's research and advisories listings; GitLab Advisory Database pages for litellm, mcp, @modelcontextprotocol/server and langflow (nothing new); LiteLLM security posts (newest 3 December); Google threat-intelligence blog; BleepingComputer; UK AISI blog and research listing (newest 10 December, already published); NCSC blog (1 December); Apollo (9 December), METR (20 November), Irregular (26 November), FAR.AI (9 November), Redwood (2 December), Epoch AI (10 to 11 December, not in scope), NIST CAISI blog, Frontier Model Forum updates, Vals AI cyber page (21 November), a Palisade mirror. Could not read: no github.com/advisories page came back from any search, so the vuln items cite Corgea's mirrors and their severities for two unscored advisories (CVE-2026-95858, CVE-2026-85991) are judgment calls; the CircleCI repository advisory fetch was refused; the AP report on the unemployment attacks was blocked. Searched only, no in-window result: OSV, NVD, Snyk, huntr; Zenity, Noma, HiddenLayer, Unit 42, Wiz, Embrace The Red, Check Point, Tenable, JFrog, Pillar, Mindgard, Lasso (grouped searches); OECD AIM, AIAAIC; Anthropic and OpenAI threat reports; Scale AI, Dreadnode, Cisco Foundation AI; Japan, Korea and Singapore AISIs; model release pages; arXiv; Palisade, Transluce, SecureBio, AVERI, AI Evaluator Forum, Haize, Lakera, Promptfoo, Patronus, AIUC, Goodfire, FLI, SaferAI, MLCommons, Partnership on AI, OECD, OWASP GenAI, EU AI Office, state legislatures. Not checked: MITRE ATLAS, AVID, Microsoft Threat Intelligence, CISA, Reuters, SecurityWeek, 404 Media, Trail of Bits, Cisco Talos, Legit Security, Koi, Protect AI, Aim Security, Straiker, Invariant Labs.",
+   "backfill": false,
+   "count": 9,
+   "by_severity": {
+    "critical": 1,
+    "high": 5,
+    "medium": 2,
+    "low": 1,
+    "info": 0
+   }
+  },
   {
    "date": "2026-12-10",
    "run_at": "2026-12-10T18:05:00-08:00",

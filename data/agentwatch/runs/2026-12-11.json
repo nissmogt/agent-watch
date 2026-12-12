@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-11",
+ "run_at": "2026-12-11T18:10:00-08:00",
+ "window_from": "2026-12-10",
+ "window_to": "2026-12-11",
+ "title": "Critical cross-tenant access flaw in Kubeflow Model Registry",
+ "summary": "Eight AI-tooling advisories published on 11 December, led by a CVSS 9.9 Kubeflow Model Registry policy flaw that lets pods in other namespaces read or change another tenant's models, plus high-severity flaws in the CircleCI MCP server, FrontMCP, the OpenA2A AIM SDK and Braintrust's Claude Agent SDK instrumentation. The AI Incident Database also logged reported AI-assisted attacks that took state unemployment insurance portals offline. No new capability or evaluator items.",
+ "sources_note": "Read: AI Incident Database home page and records 1888 and 1890 (1887, 1889 and 1891 seen only in the home-page listing and out of scope; 1886 and anything above 1891 not reachable by search); Corgea advisory pages for the eight GitHub repository advisories published, plus Corgea's research and advisories listings; GitLab Advisory Database pages for litellm, mcp, @modelcontextprotocol/server and langflow (nothing new); LiteLLM security posts (newest 3 December); Google threat-intelligence blog; BleepingComputer; UK AISI blog and research listing (newest 10 December, already published); NCSC blog (1 December); Apollo (9 December), METR (20 November), Irregular (26 November), FAR.AI (9 November), Redwood (2 December), Epoch AI (10 to 11 December, not in scope), NIST CAISI blog, Frontier Model Forum updates, Vals AI cyber page (21 November), a Palisade mirror. Could not read: no github.com/advisories page came back from any search, so the vuln items cite Corgea's mirrors and their severities for two unscored advisories (CVE-2026-95858, CVE-2026-85991) are judgment calls; the CircleCI repository advisory fetch was refused; the AP report on the unemployment attacks was blocked. Searched only, no in-window result: OSV, NVD, Snyk, huntr; Zenity, Noma, HiddenLayer, Unit 42, Wiz, Embrace The Red, Check Point, Tenable, JFrog, Pillar, Mindgard, Lasso (grouped searches); OECD AIM, AIAAIC; Anthropic and OpenAI threat reports; Scale AI, Dreadnode, Cisco Foundation AI; Japan, Korea and Singapore AISIs; model release pages; arXiv; Palisade, Transluce, SecureBio, AVERI, AI Evaluator Forum, Haize, Lakera, Promptfoo, Patronus, AIUC, Goodfire, FLI, SaferAI, MLCommons, Partnership on AI, OECD, OWASP GenAI, EU AI Office, state legislatures. Not checked: MITRE ATLAS, AVID, Microsoft Threat Intelligence, CISA, Reuters, SecurityWeek, 404 Media, Trail of Bits, Cisco Talos, Legit Security, Koi, Protect AI, Aim Security, Straiker, Invariant Labs.",
+ "backfill": false,
+ "aiid_checked_to": 1890,
+ "items": [
+  {
+   "date": "2026-12-10",
+   "track": "incident",
+   "severity": "high",
+   "title": "AI-assisted attacks reportedly knock state unemployment portals offline",
+   "summary": "Unemployment insurance systems in at least 17 US states were reportedly hit, with at least seven portals taken offline. An official told AP the attacks used AI and involved suspicious claims and altered claimant contact and banking details; the Labor Department opened a criminal investigation. Which AI tools were used is not identified.",
+   "publisher": "AI Incident Database",
+   "vendors": [],
+   "products": "unidentified AI tools used in attacks on state unemployment insurance portals",
+   "technique": "ai-assisted-intrusion",
+   "cve": "",
+   "ghsa": "",
+   "cvss": null,
+   "status": "reported",
+   "url": "https://incidentdatabase.ai/cite/1888/",
+   "source_name": "AI Incident Database",
+   "aiid": 1888,
+   "note": "AI role rests on an unnamed official's statement to AP; tools unidentified. AIID page shows no creation date; dated by its listing (2026-12-10) and Reuters/BleepingComputer reports of Dec 10."
+  },
+  {
+   "date": "2026-12-11",
+   "track": "vuln",
+   "severity": "critical",
+   "title": "Kubeflow Model Registry policy lets any pod read other tenants' models",
+   "summary": "The Model Registry's shipped Istio policy admits in-mesh requests carrying an Authorization header without a user-id header, and the server never validates tokens. A pod in another namespace can read, change or archive another tenant's registered models and artifacts. Fixed in 0.3.11.",
+   "publisher": "Corgea",
+   "vendors": [
+    "Kubeflow"
+   ],
+   "products": "kubeflow/hub Model Registry (Go)",
+   "technique": "auth-bypass",
+   "cve": "CVE-2026-63631",
+   "ghsa": "GHSA-r7g8-78wq-m666",
+   "cvss": 9.9,
+   "status": "confirmed",
+   "url": "https://corgea.com/advisories/vulnerabilities/CVE-2026-63631",
+   "source_name": "Corgea",
+   "aiid": null,
+   "note": "Read via Corgea's mirror of the GitHub repository advisory GHSA-r7g8-78wq-m666; GitHub page itself was not reachable."
+  },
+  {
+   "date": "2026-12-11",
+   "track": "vuln",
+   "severity": "high",
+   "title": "CircleCI MCP server tools allow arbitrary file write via unvalidated paths",
+   "summary": "Two tools pass a caller-supplied output directory to file-system calls unchecked, and job IDs and dates go unsanitized into file names, so files can be written anywhere the server process can reach. Prompt injection could drive this. Fixed in 0.19.1.",
+   "publisher": "Corgea",
+   "vendors": [
+    "CircleCI"
+   ],
+   "products": "@circleci/mcp-server-circleci (npm)",
+   "technique": "code-execution",
+   "cve": "CVE-2026-95857",
+   "ghsa": "GHSA-4pxc-9x5p-39fc",
+   "cvss": 8.8,
+   "status": "confirmed",
+   "url": "https://corgea.com/advisories/vulnerabilities/CVE-2026-95857",
+   "source_name": "Corgea",
+   "aiid": null,
+   "note": "Read via Corgea's mirror of the GitHub repository advisory GHSA-4pxc-9x5p-39fc; GitHub page was not reachable."
+  },
+  {
+   "date": "2026-12-11",
+   "track": "vuln",
+   "severity": "high",
+   "title": "FrontMCP JWT verifier accepts attacker-chosen issuer and skips audience check",
+   "summary": "In transparent mode the verifier trusts the token's own unverified issuer claim, and session verification skips audience validation, so tokens meant for another service can be reused. Affects versions through 1.4.0; fixed in 1.5.4.",
+   "publisher": "Corgea",
+   "vendors": [
+    "FrontMCP"
+   ],
+   "products": "@frontmcp/auth, @frontmcp/sdk (npm)",
+   "technique": "auth-bypass",
+   "cve": "CVE-2026-67532",
+   "ghsa": "GHSA-hvvp-67p3-j379",
+   "cvss": 8.1,
+   "status": "confirmed",
+   "url": "https://corgea.com/advisories/vulnerabilities/CVE-2026-67532",
+   "source_name": "Corgea",
+   "aiid": null,
+   "note": "Read via Corgea's mirror of the GitHub repository advisory GHSA-hvvp-67p3-j379; GitHub page was not reachable."
+  },
+  {
+   "date": "2026-12-11",
+   "track": "vuln",
+   "severity": "high",
+   "title": "OpenA2A AIM SDK verifies expired agent delegations as valid",
+   "summary": "The delegation and delegation-chain verification functions check signatures and scope but never the expiry window, so expired delegations pass and a child can outlive its parent. Fixed in 1.0.3.",
+   "publisher": "Corgea",
+   "vendors": [
+    "OpenA2A"
+   ],
+   "products": "@opena2a/aim-sdk (npm)",
+   "technique": "auth-bypass",
+   "cve": "CVE-2026-82400",
+   "ghsa": "GHSA-m735-6r63-9h7q",
+   "cvss": 8.1,
+   "status": "confirmed",
+   "url": "https://corgea.com/advisories/vulnerabilities/CVE-2026-82400",
+   "source_name": "Corgea",
+   "aiid": null,
+   "note": "Read via Corgea's mirror of the GitHub repository advisory GHSA-m735-6r63-9h7q; GitHub page was not reachable."
+  },
+  {
+   "date": "2026-12-11",
+   "track": "vuln",
+   "severity": "high",
+   "title": "Braintrust Claude Agent SDK instrumentation can store API keys in trace metadata",
+   "summary": "When an API key is passed directly in query options, the instrumentation records it in trace metadata visible to anyone with project access. Keys from the environment variable or env option were not captured. Upgrade to 3.23.1 and rotate exposed keys, since stored traces are not cleaned.",
+   "publisher": "Corgea",
+   "vendors": [
+    "Anthropic",
+    "Braintrust"
+   ],
+   "products": "braintrust (npm), Claude Agent SDK instrumentation",
+   "technique": "data-exposure",
+   "cve": "CVE-2026-85273",
+   "ghsa": "GHSA-h8xp-g5cq-35xw",
+   "cvss": 7.7,
+   "status": "confirmed",
+   "url": "https://corgea.com/advisories/vulnerabilities/CVE-2026-85273",
+   "source_name": "Corgea",
+   "aiid": null,
+   "note": "Read via Corgea's mirror of the GitHub repository advisory GHSA-h8xp-g5cq-35xw; GitHub page was not reachable."
+  },
+  {
+   "date": "2026-12-11",
+   "track": "vuln",
+   "severity": "medium",
+   "title": "CircleCI MCP server remote transport serves unauthenticated clients when auth is off",
+   "summary": "With shared-token mode and request auth disabled, a network attacker can pass the Host/Origin check by sending a Host header and call tools such as pipeline runs using the server's token. Fixed in 0.19.2, which refuses to start in that configuration on non-loopback binds.",
+   "publisher": "Corgea",
+   "vendors": [
+    "CircleCI"
+   ],
+   "products": "@circleci/mcp-server-circleci (npm)",
+   "technique": "auth-bypass",
+   "cve": "CVE-2026-95858",
+   "ghsa": "GHSA-xv5j-cwgj-22r4",
+   "cvss": null,
+   "status": "confirmed",
+   "url": "https://corgea.com/advisories/vulnerabilities/CVE-2026-95858",
+   "source_name": "Corgea",
+   "aiid": null,
+   "note": "Read via Corgea's mirror of the GitHub repository advisory GHSA-xv5j-cwgj-22r4; no CVSS score shown on the page, severity assigned as medium by judgment."
+  },
+  {
+   "date": "2026-12-11",
+   "track": "vuln",
+   "severity": "medium",
+   "title": "OpenLore writes spec files outside the project via LLM-supplied domain field",
+   "summary": "The domain value returned by an LLM is used unchanged to build an output path with no traversal check, so content in an analyzed repository can make the tool write Markdown to arbitrary locations. Fixed in 2.1.8.",
+   "publisher": "Corgea",
+   "vendors": [
+    "OpenLore"
+   ],
+   "products": "openlore (npm)",
+   "technique": "prompt-injection",
+   "cve": "CVE-2026-87001",
+   "ghsa": "GHSA-5j8x-q7q6-58j5",
+   "cvss": 4.7,
+   "status": "confirmed",
+   "url": "https://corgea.com/advisories/vulnerabilities/CVE-2026-87001",
+   "source_name": "Corgea",
+   "aiid": null,
+   "note": "Read via Corgea's mirror of the GitHub repository advisory GHSA-5j8x-q7q6-58j5; GitHub page was not reachable."
+  },
+  {
+   "date": "2026-12-11",
+   "track": "vuln",
+   "severity": "low",
+   "title": "deja-vu agent tool leaves config backups world-readable and trusts session IDs",
+   "summary": "Install writes backup and new agent config files with mode 0644, exposing API keys in MCP server env blocks to other local users, and the resume command builds shell commands from unvalidated session IDs. Fixed in 0.13.0.",
+   "publisher": "Corgea",
+   "vendors": [
+    "deja-vu"
+   ],
+   "products": "github.com/vshulcz/deja-vu (Go)",
+   "technique": "credential-theft",
+   "cve": "CVE-2026-85991",
+   "ghsa": "GHSA-x885-hr98-9crg",
+   "cvss": null,
+   "status": "confirmed",
+   "url": "https://corgea.com/advisories/vulnerabilities/CVE-2026-85991",
+   "source_name": "Corgea",
+   "aiid": null,
+   "note": "Read via Corgea's mirror of the GitHub repository advisory GHSA-x885-hr98-9crg; no CVSS shown, severity assigned low by judgment as a local-user issue."
+  }
+ ]
+}
