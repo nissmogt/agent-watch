@@ -6,7 +6,7 @@
 "track": "evaluator",
 "severity": "info",
 "title": "METR note tests how AI agents fare against human and AI adversaries",
-"summary": "METR published three preliminary case studies of frontier agents in adversarial settings: a contest for admin control of a Git hosting service, social deception games against humans, and an injection benchmark where one agent plants files to steer another. Agents worked far faster than humans but showed little stealth, and several injector agents succeeded against worker agents. The authors say the settings are toy approximations with small samples.",
+"summary": "METR published three preliminary case studies of frontier agents in adversarial settings: a contest for admin control of a Git hosting service, social deception games against humans, and an injection benchmark where one agent plants files to steer another. Agents ran far more commands than the human players but showed little stealth, and several injector agents succeeded against worker agents. The authors say the settings are toy approximations with small samples.",
 "publisher": "METR",
 "vendors": [
 "Anthropic",
