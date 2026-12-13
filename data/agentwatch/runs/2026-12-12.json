@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-12",
+  "run_at": "2026-12-12T18:00:00-08:00",
+  "window_from": "2026-12-11",
+  "window_to": "2026-12-12",
+  "title": "METR tests how AI agents fare against human and AI adversaries",
+  "summary": "No new AI-product advisories, qualifying AI incidents or offensive-cyber measurements turned up for 11-12 December. The one new item is an informational METR note with three preliminary case studies of frontier agents in adversarial settings, including an injection benchmark where one agent planted files to steer another.",
+  "sources_note": "Read: AI Incident Database home page and records 1890 and 1891 (1890, an Airbnb v. Tillman court ruling on a litigant's use of a coding agent, and 1891, an AI-generated victim video, judged out of scope; nothing above 1891 listed or reachable by search); Corgea advisories listing (AI/MCP entries for 11-12 December already published); GitLab Advisory Database pages for litellm and mcp (no dated new entries); GitHub advisory listing copies (stale or dated 9 December); llama.cpp security page; HiddenLayer, Pillar, Wiz, Trail of Bits, Straiker and Lasso research indexes; The Hacker News AI labels; UK AISI blog (newest 10 December); METR notes index; Apollo, Redwood, NIST CAISI, FAR.AI and Irregular indexes; FLI AI Safety Index Winter 2026 (dated only December 2026, so not published). Could not read: eight Corgea vulnerability detail pages for 11 December entries whose package was not shown in the listing (CVE-2026-86057, -75515, -97383, -62980, -77566, -77563, -77527, -87003), which no search returned; a few further Go and npm entries on that listing were not opened. Searched only, with no in-window result: GitHub advisory searches for all tracked AI packages, OSV, NVD, huntr and Snyk; vendor research from Zenity, Noma, Unit 42, Embrace The Red, Check Point, Tenable, Legit, Koi, JFrog, Cisco Talos, Mindgard and Invariant; AIAAIC, OECD AIM, MITRE ATLAS and AVID; vendor threat-intelligence reports and security press; Palisade, Dreadnode, Epoch, Scale AI, Vals AI, Cisco Foundation AI, Asian AISIs, system cards and arXiv; Transluce, Promptfoo, Lakera, Gray Swan, Haize, Goodfire, SecureBio, EU AI Office, MLCommons, OWASP GenAI and state legislatures. Not reached: Patronus, AIUC, AVERI, AI Evaluator Forum, SaferAI, Partnership on AI and OECD evaluator pages.",
+  "backfill": false,
+  "aiid_checked_to": 1891,
+  "items": [
+    {
+      "date": "2026-12-11",
+      "track": "evaluator",
+      "severity": "info",
+      "title": "METR note tests how AI agents fare against human and AI adversaries",
+      "summary": "METR published three preliminary case studies of frontier agents in adversarial settings: a contest for admin control of a Git hosting service, social deception games against humans, and an injection benchmark where one agent plants files to steer another. Agents ran far more commands than the human players but showed little stealth, and several injector agents succeeded against worker agents. The authors say the settings are toy approximations with small samples.",
+      "publisher": "METR",
+      "vendors": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "products": "Claude Opus 5 / Opus 5.5, GPT-5.6 Sol, GPT-6 Astra (adversarial agent case studies)",
+      "technique": "other",
+      "cve": "",
+      "ghsa": "",
+      "cvss": null,
+      "status": "",
+      "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/",
+      "source_name": "METR",
+      "aiid": null,
+      "note": "Other models in the study (Fable 5.1/5.2) not attributed to a vendor in the source summary. Preliminary, small-sample results."
+    }
+  ]
+}

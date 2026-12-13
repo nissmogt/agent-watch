@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11",
+"updated": "2026-12-12",
 "items": [
 {
 "date": "2026-12-11",
@@ -185,6 +185,30 @@
 "note": "Read via Corgea's mirror of the GitHub repository advisory GHSA-x885-hr98-9crg; no CVSS shown, severity assigned low by judgment as a local-user issue.",
 "id": "2026-12-11/2026-12-11-deja-vu-agent-tool-leaves-config-backups-world-r",
 "added": "2026-12-11"
+},
+{
+"date": "2026-12-11",
+"track": "evaluator",
+"severity": "info",
+"title": "METR note tests how AI agents fare against human and AI adversaries",
+"summary": "METR published three preliminary case studies of frontier agents in adversarial settings: a contest for admin control of a Git hosting service, social deception games against humans, and an injection benchmark where one agent plants files to steer another. Agents ran far more commands than the human players but showed little stealth, and several injector agents succeeded against worker agents. The authors say the settings are toy approximations with small samples.",
+"publisher": "METR",
+"vendors": [
+"Anthropic",
+"OpenAI"
+],
+"products": "Claude Opus 5 / Opus 5.5, GPT-5.6 Sol, GPT-6 Astra (adversarial agent case studies)",
+"technique": "other",
+"cve": "",
+"ghsa": "",
+"cvss": null,
+"status": "",
+"url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/",
+"source_name": "METR",
+"aiid": null,
+"note": "Other models in the study (Fable 5.1/5.2) not attributed to a vendor in the source summary. Preliminary, small-sample results.",
+"id": "2026-12-12/2026-12-11-metr-note-tests-how-ai-agents-fare-against-human",
+"added": "2026-12-12"
 },
 {
 "date": "2026-12-10",
