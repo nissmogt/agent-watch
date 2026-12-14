@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-13",
+ "run_at": "2026-12-13T17:52:22-08:00",
+ "window_from": "2026-12-12",
+ "window_to": "2026-12-13",
+ "title": "Quiet day",
+ "summary": "No new AI-product advisories, qualifying AI incidents, offensive-cyber measurements or evaluator news dated 12 or 13 December turned up. AI Incident Database record 1892, an AI-assisted intrusion at Interac, was reviewed but its reports predate the window.",
+ "sources_note": "Read: AI Incident Database home and discover pages and records 1888, 1890, 1891 and 1892 (1892 dropped: no creation date shown and its reports date from about 7 December); OECD AIM incident page; CISA bulletin (1 December); GitHub withdrawn-advisories listing and n8n security advisories; GitLab Advisory Database pages for MCP Python and TypeScript SDKs and package lists for langgraph, vllm and langflow (lists carry no dates); OSV Ollama record; Corgea listings for litellm and open-webui (newest Open WebUI CVE-2026-140117 dated 10 December, outside the window); UK AISI blog (newest 10 December); METR, Apollo, Redwood, Epoch AI, NIST CAISI, Irregular, Palisade, FAR.AI, Gray Swan, Zenity, Lakera, HiddenLayer, Frontier Model Forum and Partnership on AI indexes; Anthropic system-cards page; FLI AI Safety Index Winter 2026 (still dated only December 2026, so not published). Could not read: AIID records above 1892 (no search result or link reached them); the OWASP GenAI index (fetch refused); The Register article redirected to a paywall host; Goodfire blog redirect; individual GitLab pages for the newest vllm and langflow CVEs. Searched only, with no in-window result: GitHub advisory searches for every tracked AI package term, NVD, Snyk and huntr; one search each for Zenity, Noma, Embrace The Red, HiddenLayer, Unit 42, Wiz, Check Point, JFrog, Koi, Trail of Bits, Pillar, Invariant, Mindgard, Lasso, Cisco Talos, Tenable, Legit, Protect AI, Aim and Straiker; AIAAIC, MITRE ATLAS and AVID; Anthropic, OpenAI, Google and Microsoft threat reports, Reuters, Wired, 404 Media, The Record, SecurityWeek, BleepingComputer and The Hacker News; OpenAI, Google, xAI and Meta system cards, arXiv, Dreadnode, Scale AI, Vals AI, Cisco Foundation AI and Asian AISIs; SecureBio, AVERI, AI Evaluator Forum, Haize, Patronus, AIUC, Noma, SaferAI, OECD, Transluce, MLCommons, EU AI Office and state legislatures. Several indexes were served from stored copies and may lag the live sites.",
+ "backfill": false,
+ "aiid_checked_to": 1892,
+ "items": []
+}
