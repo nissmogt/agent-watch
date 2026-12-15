@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-14",
+ "run_at": "2026-12-14T17:45:56-08:00",
+ "window_from": "2026-12-13",
+ "window_to": "2026-12-14",
+ "title": "Quiet day",
+ "summary": "No new AI-product advisories, qualifying AI incidents, offensive-cyber measurements or evaluator news dated 13 or 14 December turned up. The AI Incident Database still lists record 1892 as its newest, and the latest evaluator posts found (METR, Epoch AI, UK AISI, Apollo) predate the window.",
+ "sources_note": "Read: AI Incident Database home page (newest listed record 1892, already checked; no record above it reachable, and its history and summary list pages rendered empty); GitLab Advisory Database package lists for langflow, vllm, mcp and mlflow (no per-advisory dates; newest entries traced to September and October via Corgea pages); n8n security advisories (stored copy from late October); Tenable research advisories (newest 24 November); JFrog vulnerability research (newest 16 November); Protect AI Sightline (undated); CSA daily briefings of 11 and 12 December; indexes for UK AISI (newest 10 December), NIST CAISI (24 November), Irregular (26 November), FAR.AI (9 November), METR (11 December), Apollo, Redwood, Epoch AI (14 December data insights, none on cyber or evaluation gaming), Palisade, Scale AI, Vals AI cyber benchmark, Gray Swan, Frontier Model Forum, MLCommons and the FLI Winter 2026 index (still dated only December 2026). Searched only, with no in-window result: GitHub advisory searches (they returned mirror sites rather than github.com/advisories pages, and not every tracked term was searched), OSV, NVD, Snyk; Zenity, Noma, HiddenLayer, Unit 42, Wiz, Embrace The Red, Trail of Bits, Check Point, Cisco Talos, Koi; OECD AIM; Anthropic, OpenAI and Google threat reports and general news searches; Dreadnode, Cisco Foundation AI, Asian AISIs, arXiv and model launch pages; Transluce, Haize, Lakera, Promptfoo, Patronus, AIUC, Mindgard, Lasso, SecureBio, SaferAI, AVERI, Partnership on AI, OECD, OWASP GenAI, EU AI Office and California legislature. Not reached: huntr, Pillar, Invariant Labs, Legit Security, Aim Security, Straiker, AIAAIC, MITRE ATLAS, AVID, Microsoft Threat Intelligence, Nightingale Collective, CISA and the AI Evaluator Forum; the Goodfire blog redirected and was not followed. Several indexes were served from stored copies and may lag the live sites.",
+ "backfill": false,
+ "aiid_checked_to": 1892,
+ "items": []
+}
