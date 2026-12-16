@@ -1,6 +1,29 @@
 {
-"updated": "2026-12-14",
+"updated": "2026-12-15",
 "items": [
+{
+"date": "2026-12-14",
+"track": "vuln",
+"severity": "high",
+"title": "Official zotero-mcp-server release hijacked to ship Windows and macOS malware",
+"summary": "Attackers used the maintainer's stolen credentials to publish a malicious 0.18.1 of the zotero-mcp-server Python package through the project's normal GitHub release flow, and Docker images on GitHub Container Registry also carried the malware files. The dropper fetches native malware when an MCP client starts the server. PyPI quarantined 0.18.1; 0.18.0 is the last known safe version, and users are told to rotate secrets from a clean device.",
+"publisher": "The Hacker News",
+"vendors": [
+"zotero-mcp-server maintainers"
+],
+"products": "zotero-mcp-server 0.18.1 (pip, GHCR images)",
+"technique": "supply-chain",
+"cve": "",
+"ghsa": "",
+"cvss": null,
+"status": "confirmed",
+"url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+"source_name": "The Hacker News",
+"aiid": null,
+"note": "Malicious release was published 2026-12-10; the article reporting it is dated 2026-12-14. No CVE or CVSS exists. Could also be read as an incident; filed under vuln as a compromised shipped MCP server.",
+"id": "2026-12-15/2026-12-14-official-zotero-mcp-server-release-hijacked-to-s",
+"added": "2026-12-15"
+},
 {
 "date": "2026-12-11",
 "track": "vuln",
