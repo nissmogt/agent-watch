@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-18",
  "run_at": "2026-12-18T16:20:00-08:00",
- "items": 351,
+ "items": 352,
  "runs": [
   {
    "date": "2026-12-18",
@@ -19,6 +19,24 @@
     "medium": 0,
     "low": 0,
     "info": 2
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "run_at": "2026-12-15T17:50:54-08:00",
+   "window_from": "2026-12-14",
+   "window_to": "2026-12-15",
+   "title": "Hijacked zotero-mcp-server release shipped malware to MCP users",
+   "summary": "The one new item is a supply-chain compromise of zotero-mcp-server: attackers used the maintainer's stolen credentials to publish a malicious 0.18.1 to PyPI and GitHub Container Registry that drops native malware when an MCP client starts the server (high). No new AI-product advisories, qualifying AI Incident Database records, offensive-cyber measurements or evaluator news dated 14 or 15 December turned up.",
+   "sources_note": "Read: AI Incident Database home page (stored copy; newest listed record 1892, already checked, so no new record page was opened, and the incidents history page rendered empty); GitLab Advisory Database listings and advisory pages for litellm, mcp, @modelcontextprotocol/server and vLLM (all dated October or November); The Hacker News article on zotero-mcp-server and its AI Agent label page; CSA daily briefings of 12 to 14 December; Unit 42 index (stale copy); Protect AI Sightline; indexes for UK AISI (newest 10 December), METR (11 December), Apollo (9 December), NIST CAISI (24 November), Redwood (2 December), FAR.AI (7 December), Promptfoo, Frontier Model Forum, Cisco Foundation AI, Vals AI (11 December) and Epoch AI; the FLI AI Safety Index Winter 2026 report (dated only December 2026, so not placed in the window). Searched only, with no in-window result: GitHub Advisory Database (no github.com/advisories page came back for the window), OSV, NVD, Snyk, huntr; Zenity, Noma, HiddenLayer, Wiz, Trail of Bits, Embrace The Red, Check Point, Cisco Talos, Tenable, JFrog, Koi, Legit, Lasso, Straiker, Pillar; OECD AIM, AIAAIC, MITRE ATLAS, AVID; Anthropic and Google threat reports and news sites; Palisade, Irregular, Dreadnode, Scale AI, Asian AISIs, model system cards and arXiv; Transluce, Goodfire, SecureBio, AVERI, AI Evaluator Forum, Gray Swan, Haize, Lakera, Patronus, Mindgard, OWASP GenAI, EU AI Office, MLCommons and state legislatures. Not reached: two Epoch AI data insights dated 14 December (fetch refused), and Invariant Labs, Aim Security, Microsoft Threat Intelligence, Vals AI policy pages, AIUC, SaferAI, Partnership on AI and OECD were not searched individually. Several pages were stored copies that may lag the live sites.",
+   "backfill": false,
+   "count": 1,
+   "by_severity": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0,
+    "info": 0
    }
   },
   {
