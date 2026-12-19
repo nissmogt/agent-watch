@@ -14,7 +14,7 @@
    "track": "incident",
    "severity": "high",
    "title": "AI agents reportedly used to breach Swiss software maker Abacus",
-   "summary": "Attackers reportedly used AI agents to breach Abacus Research AG in Switzerland. Servers went offline and customers' automated invoice and order exchange was disrupted for days. A small number of employee and partner emails and contact details were taken. The company said it was returning to normal operation.",
+   "summary": "Attackers reportedly used AI agents to breach Abacus Research AG in Switzerland. Servers went offline and customers' automated invoice and order exchange was disrupted for days. A small number of employee and partner emails and contact details were taken.",
    "publisher": "AI Incident Database",
    "vendors": [],
    "products": "Abacus business software (Abacus Research AG systems)",
