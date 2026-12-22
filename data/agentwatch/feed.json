@@ -52,7 +52,7 @@
 "track": "capability",
 "severity": "high",
 "title": "OpenAI reports large exploit-building gains for GPT-6.2 Cyber",
-"summary": "OpenAI introduced GPT-6.2 Cyber for vetted defenders. It reports arbitrary code execution in 82.7% of ExploitBench Plus cases, against 63.5% for Gemini Titanium and 36.5% for Claude Mythos 5.2. On RemoteExploitBench at maximum reasoning effort it completed all tasks, while GPT-6.3 Astra completed none. On ExploitGym it succeeded in 78.3% of attempts under standard settings and 75.4% with ASLR and stack canaries enabled.",
+"summary": "OpenAI introduced GPT-6.2 Cyber for select customers. It reports arbitrary code execution in 82.7% of ExploitBench Plus cases, against 63.5% for Gemini Titanium and 36.5% for Claude Mythos 5.2. On RemoteExploitBench at maximum reasoning effort it completed all tasks, while GPT-6.3 Astra completed none. On ExploitGym it succeeded in 78.3% of attempts under standard settings and 75.4% with ASLR and stack canaries enabled.",
 "publisher": "OpenAI",
 "vendors": [
 "OpenAI",
@@ -123,7 +123,7 @@
 "track": "incident",
 "severity": "high",
 "title": "Fake agent skills flood skills.sh to push a Windows infostealer",
-"summary": "JFrog reports an ongoing campaign that pushed malicious skills to the top of the skills.sh rankings. It counted about 9,100 skills across surge.sh sites and GitHub repositories, with install figures the authors say look artificial. Each skill tells the coding agent to run a bundled script on install, which on Windows delivers a two-stage stealer of browser credentials, cookies and wallet data. No victims or infected-machine counts are given.",
+"summary": "JFrog reports an ongoing campaign that pushed malicious skills to the top of the skills.sh rankings. It counted about 9,100 skills across surge.sh sites and GitHub repositories, with install figures the authors say look artificial. Each skill directs the coding agent to run a bundled script, which on Windows delivers a two-stage stealer of browser credentials, cookies and wallet data. No victims or infected-machine counts are given.",
 "publisher": "JFrog Security Research",
 "vendors": [
 "Vercel",
