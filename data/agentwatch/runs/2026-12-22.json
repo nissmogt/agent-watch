@@ -5,7 +5,7 @@
  "window_to": "2026-12-22",
  "title": "Ivanti takes cloud ITSM offline after an attack it and Microsoft tie to agentic AI tools",
  "summary": "Ivanti suspended its hosted ITSM service after attackers used stored customer integration credentials to reach linked Microsoft Entra apps; Ivanti and Microsoft (tracking Storm-3429) attribute the attack to AI-driven tooling (critical). Hunt.io found exposed workspaces where AI agents ran most of an attack campaign against defense suppliers, Wyoming tied a weekend attack on state web servers to AI-assisted exploitation, and a hijacked PyMilvus 3.0.6 release on PyPI carried a credential stealer aimed at AI coding-tool secrets (all high).",
- "sources_note": "Read: AI Incident Database home page (stored copy from 22 December, nothing above record 1910) and AI-agent entity page; The Hacker News, StateScoop, Hunt.io, Microsoft's 21 December CyberStrikeAI post, CrowdStrike, Okta, SOCRadar, SafeDep, Transluce, The Record, SecurityWeek, CyberScoop, Check Point weekly; GitLab Advisory Database listings (mostly undated), VulnCheck advisories, Red Hat CVE pages, IBM bulletins, Tenable advisories, Unit 42, Mindgard, Straiker, Pillar, HiddenLayer, Wiz, Zenity, Embrace The Red, JFrog, Trail of Bits; indexes for UK AISI, US CAISI, Irregular, FAR.AI, METR, Apollo, Epoch AI, Scale, Vals, Redwood, Transluce, SecureBio, AVERI, Frontier Model Forum, MLCommons, Palisade, Gray Swan, OWASP GenAI, Anthropic and OpenAI news; arXiv cs.CR listings (stored copies to 18 December). Searched only: GitHub Advisory Database (no advisory page for the window came back, and claude, copilot and agent terms got no dedicated search), OSV, NVD, Snyk, huntr, Noma, Invariant, Lasso, Cisco Talos, Legit, Koi, Protect AI, Aim; OECD AIM, AIAAIC, MITRE ATLAS, AVID, Google GTIG, CISA, Reuters; Dreadnode, Japan/Korea/Singapore AISIs, Cisco Foundation AI, Google, xAI and Meta release pages; AI Evaluator Forum, Haize, Lakera, Patronus, AIUC, Goodfire, EU AI Office, SaferAI, OECD, state legislatures. Not reached: three Irregular assessments (GPT-6.2 Cyber, Claude Opus/Sonnet 5.6 on CyScenarioBench, GPT-Ada) listed as 22 December on one copy of its index but not openable; a METR report on Anthropic agents seen only in a Reuters repost; arXiv listings for 21-22 December; OpenAI's GPT-6.2 Cyber deployment page; JFrog and Aikido PyMilvus posts; Wired and 404 Media; Help Net Security and StepSecurity pages; CSA daily for 22 December.",
+ "sources_note": "Read: AI Incident Database home page (stored copy from 22 December, nothing above record 1910) and AI-agent entity page; The Hacker News, StateScoop, Hunt.io, Microsoft's 21 December CyberStrikeAI post, CrowdStrike, Okta, SOCRadar, SafeDep, Transluce, The Record, SecurityWeek, CyberScoop, Check Point weekly; GitLab Advisory Database listings (mostly undated), VulnCheck advisories, Red Hat CVE pages, IBM bulletins, Tenable advisories, Unit 42, Mindgard, Straiker, Pillar, HiddenLayer, Wiz, Zenity, Embrace The Red, JFrog, Trail of Bits; indexes for UK AISI, US CAISI, Irregular, FAR.AI, METR, Apollo, Epoch AI, Scale, Vals, Redwood, Transluce, SecureBio, AVERI, Frontier Model Forum, MLCommons, Palisade, Gray Swan, OWASP GenAI, Anthropic and OpenAI news; arXiv cs.CR listings (stored copies to 18 December). Searched only: GitHub Advisory Database (no advisory page for the window came back, and claude, copilot and agent terms got no dedicated search), OSV, NVD, Snyk, huntr, Noma, Invariant, Lasso, Cisco Talos, Legit, Koi, Protect AI, Aim; OECD AIM, AIAAIC, MITRE ATLAS, AVID, Google GTIG, CISA, Reuters; Dreadnode, Japan/Korea/Singapore AISIs, Cisco Foundation AI, Google, xAI and Meta release pages; AI Evaluator Forum, Haize, Lakera, Patronus, AIUC, Goodfire, EU AI Office, SaferAI, OECD, state legislatures. Not reached: three Irregular assessments (GPT-6.2 Cyber, Claude Opus/Sonnet 5.6 on CyScenarioBench, GPT-Ada) listed as 22 December on one copy of its index but not openable; METR's 22 December assessment of misalignment in Anthropic models (seen in a Reuters repost and a search listing, but its page did not come back in this run's searches); arXiv listings for 21-22 December; OpenAI's GPT-6.2 Cyber deployment page; JFrog and Aikido PyMilvus posts; Wired and 404 Media; Help Net Security and StepSecurity pages; CSA daily for 22 December.",
  "backfill": false,
  "aiid_checked_to": 1910,
  "items": [
@@ -101,11 +101,7 @@
     "DeepSeek",
     "Alibaba",
     "Anthropic",
-    "OpenAI",
-    "Google",
-    "Amazon",
-    "Moonshot AI",
-    "NVIDIA"
+    "OpenAI"
    ],
    "products": "CyberWarBench",
    "technique": "cyber-capability",
@@ -116,7 +112,7 @@
    "url": "https://www.cyberwarbench.com/",
    "source_name": "Thoughtful Lab",
    "aiid": null,
-   "note": "Vendor-run benchmark from a company that builds AI cyber defence tools. The page is dated only December 2026; the 21 December date comes from Sulat's account of the lab's launch post, and The Next Web says results were first reported that Monday. Attacker score intervals overlap, so the lead is not settled."
+   "note": "Vendor-run benchmark from a company that builds AI cyber defence tools. Vendors lists only the developers of models named in the summary; the benchmark tested more. The page is dated only December 2026; the 21 December date comes from Sulat's account of the lab's launch post. Attacker score intervals overlap, so the lead is not settled."
   },
   {
    "date": "2026-12-22",

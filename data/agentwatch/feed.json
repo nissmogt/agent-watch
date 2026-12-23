@@ -311,11 +311,7 @@
 "DeepSeek",
 "Alibaba",
 "Anthropic",
-"OpenAI",
-"Google",
-"Amazon",
-"Moonshot AI",
-"NVIDIA"
+"OpenAI"
 ],
 "products": "CyberWarBench",
 "technique": "cyber-capability",
@@ -326,7 +322,7 @@
 "url": "https://www.cyberwarbench.com/",
 "source_name": "Thoughtful Lab",
 "aiid": null,
-"note": "Vendor-run benchmark from a company that builds AI cyber defence tools. The page is dated only December 2026; the 21 December date comes from Sulat's account of the lab's launch post, and The Next Web says results were first reported that Monday. Attacker score intervals overlap, so the lead is not settled.",
+"note": "Vendor-run benchmark from a company that builds AI cyber defence tools. Vendors lists only the developers of models named in the summary; the benchmark tested more. The page is dated only December 2026; the 21 December date comes from Sulat's account of the lab's launch post. Attacker score intervals overlap, so the lead is not settled.",
 "id": "2026-12-22/2026-12-21-cyberwarbench-pits-ai-attackers-against-ai-defen",
 "added": "2026-12-22"
 },
