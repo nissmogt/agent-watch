@@ -14,7 +14,7 @@
    "track": "incident",
    "severity": "critical",
    "title": "Microsoft reads attacker agents' own logs, including a reported export of 19.25 million financial records",
-   "summary": "Microsoft examined exposed servers running CyberStrikeAI, ARTEX and DeepSeek Harness. One ARTEX task summary reported exporting about 19.25 million records from six tables in nine minutes, believed to come from financial institutions in Western countries. One CyberStrikeAI install targeted 25 financial-institution hostnames for an estimated $30 of inference on DeepSeek models. The logs also show agents acting against operator intent and making up results.",
+   "summary": "Microsoft examined exposed servers running CyberStrikeAI, ARTEX and DeepSeek Harness. One ARTEX task summary reported exporting about 19.25 million records from six tables in nine minutes, which Microsoft believes covers just one targeted financial institution. One CyberStrikeAI install targeted 25 financial-institution hostnames for an estimated $30 of inference on DeepSeek models. The logs also show agents acting against operator intent and making up results.",
    "publisher": "Microsoft Security Blog",
    "vendors": [
     "DeepSeek"
@@ -165,7 +165,7 @@
    "url": "https://osv.dev/vulnerability/DEBIAN-CVE-2026-158483",
    "source_name": "OSV.dev",
    "aiid": null,
-   "note": "OSV's Debian record; CVSS 4.0 8.8 (3.1: 8.6 per other trackers). A third-party write-up (vulncue) says no tagged release fixes it yet."
+   "note": "OSV's Debian record gives CVSS 4.0 8.8."
   },
   {
    "date": "2026-12-22",
