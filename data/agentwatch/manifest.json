@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-22",
- "run_at": "2026-12-22T18:12:00-08:00",
- "items": 378,
+ "updated": "2026-12-24",
+ "run_at": "2026-12-24T18:20:00-08:00",
+ "items": 400,
  "runs": [
+  {
+   "date": "2026-12-24",
+   "run_at": "2026-12-24T18:20:00-08:00",
+   "window_from": "2026-12-22",
+   "window_to": "2026-12-24",
+   "title": "Microsoft reads attacker AI agents' own logs, including a reported 19.25 million-record export",
+   "summary": "Several reports described AI attack agents used in real intrusions: Microsoft's review of attacker agents' own conversation logs, Censys on a pentest agent swapping downloads for malware, JPCERT/CC on AI agent frameworks breaking into Japanese servers, Cloudflare's account of live agent-driven intrusions and KELA on ARTEX-driven breaches (all critical). Irregular published three pre-release offensive-cyber assessments of GPT-6.2 Cyber, GPT-Ada and Claude Opus/Sonnet 5.6 (high), and METR released embedded alignment and control assessments of Anthropic models.",
+   "sources_note": "Read: AI Incident Database home page and record 1910 (stored copies from 24 December; nothing above 1910 listed), OECD AIM, AIAAIC index, MITRE ATLAS releases (stored 7 December); Microsoft, Censys, JPCERT/CC, Cloudflare, KELA, Silent Push, ABC News, The Hacker News, TechCrunch; OSV.dev, VulnCheck, GitLab Advisory Database, AWS and IBM bulletins; Irregular, METR, Apollo, Redwood, SecureBio, Frontier Model Forum, FAR.AI, Transluce, UK AISI, AVERI, Palisade, Dreadnode, Epoch, Scale, Vals, Cisco AI, SaferAI, MLCommons, OWASP GenAI, HiddenLayer, Noma, Promptfoo, AIUC-1, US CAISI, FLI, OpenAI deployment-safety and Anthropic system-card indexes; arXiv cs.CR and cs.AI listings (partial). Searched only: GitHub Advisory Database (no GitHub advisory page opened), NVD, Snyk, huntr, AVID, the researcher and vendor labs on the vuln list, Anthropic/OpenAI/Google threat reports, CISA, Reuters, The Record, SecurityWeek, 404 Media, BleepingComputer, Japan/Korea/Singapore AISIs, Google/xAI/Meta releases, AI Evaluator Forum, Haize, Lakera, Patronus, Mindgard, Lasso, Zenity, Goodfire, EU AI Office, Partnership on AI, OECD, state legislatures. Not reached: Wired; NVIDIA's Dynamo bulletin; the Claude Opus/Sonnet 5.6 system card; the Vals CyberOffense leaderboard; arXiv 2612.38902; an FMF technical-committee update; Knostic's ComfyUI post and a BleepingComputer InfraTrust article. Left out because only third-party aggregator pages could be read: NVIDIA Dynamo CVE-2026-67467, Google Agent Mesh, Arize Phoenix, MongoDB MCP Server, n8n and vLLM advisories, and a Vals CyberOffense result. Not counted as new: mcp-memory-service CVEs published 22 December, whose advisories were mostly first published August to November.",
+   "backfill": false,
+   "count": 22,
+   "by_severity": {
+    "critical": 5,
+    "high": 8,
+    "medium": 2,
+    "low": 0,
+    "info": 7
+   }
+  },
   {
    "date": "2026-12-22",
    "run_at": "2026-12-22T18:12:00-08:00",
