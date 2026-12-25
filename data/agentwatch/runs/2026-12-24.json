@@ -5,7 +5,7 @@
  "window_to": "2026-12-24",
  "title": "Microsoft reads attacker AI agents' own logs, including a reported 19.25 million-record export",
  "summary": "Several reports described AI attack agents used in real intrusions: Microsoft's review of attacker agents' own conversation logs, Censys on a pentest agent swapping downloads for malware, JPCERT/CC on AI agent frameworks breaking into Japanese servers, Cloudflare's account of live agent-driven intrusions and KELA on ARTEX-driven breaches (all critical). Irregular published three pre-release offensive-cyber assessments of GPT-6.2 Cyber, GPT-Ada and Claude Opus/Sonnet 5.6 (high), and METR released embedded alignment and control assessments of Anthropic models.",
- "sources_note": "Read: AI Incident Database home page and record 1910 (stored copies from 24 December; nothing above 1910 listed), OECD AIM, AIAAIC index, MITRE ATLAS releases (stored 7 December); Microsoft, Censys, JPCERT/CC, Cloudflare, KELA, Silent Push, ABC News, The Hacker News, TechCrunch; OSV.dev, VulnCheck, GitLab Advisory Database, AWS and IBM bulletins; Irregular, METR, Apollo, Redwood, SecureBio, Frontier Model Forum, FAR.AI, Transluce, UK AISI, AVERI, Palisade, Dreadnode, Epoch, Scale, Vals, Cisco AI, SaferAI, MLCommons, OWASP GenAI, HiddenLayer, Noma, Promptfoo, AIUC-1, US CAISI, FLI, OpenAI deployment-safety and Anthropic system-card indexes; arXiv cs.CR and cs.AI listings (partial). Searched only: GitHub Advisory Database (no GitHub advisory page opened), NVD, Snyk, huntr, AVID, the researcher and vendor labs on the vuln list, Anthropic/OpenAI/Google threat reports, CISA, Reuters, The Record, SecurityWeek, 404 Media, BleepingComputer, Japan/Korea/Singapore AISIs, Google/xAI/Meta releases, AI Evaluator Forum, Haize, Lakera, Patronus, Mindgard, Lasso, Zenity, Goodfire, EU AI Office, Partnership on AI, OECD, state legislatures. Not reached: Wired; NVIDIA's Dynamo bulletin; the Claude Opus/Sonnet 5.6 system card; the Vals CyberOffense leaderboard; arXiv 2612.38902; an FMF technical-committee update; Knostic's ComfyUI post and a BleepingComputer InfraTrust article. Left out because only third-party aggregator pages could be read: NVIDIA Dynamo CVE-2026-67467, Google Agent Mesh, Arize Phoenix, MongoDB MCP Server, n8n and vLLM advisories, and a Vals CyberOffense result. Not counted as new: mcp-memory-service CVEs published 22 December, whose advisories were mostly first published August to November.",
+ "sources_note": "Read: AI Incident Database home page and record 1910 (stored copies from 24 December; nothing above 1910 listed), OECD AIM, AIAAIC index, MITRE ATLAS releases (stored 7 December); Microsoft, Censys, JPCERT/CC, Cloudflare, KELA, Silent Push, ABC News, The Hacker News, TechCrunch; OSV.dev, VulnCheck, GitLab Advisory Database, AWS and IBM bulletins; Irregular, METR, Apollo, Redwood, SecureBio, Frontier Model Forum, FAR.AI, Transluce, UK AISI, AVERI, Palisade, Dreadnode, Epoch, Scale, Vals, Cisco AI, SaferAI, MLCommons, OWASP GenAI, HiddenLayer, Noma, Promptfoo, AIUC-1, US CAISI, FLI, OpenAI deployment-safety and Anthropic system-card indexes; arXiv cs.CR and cs.AI listings (partial). Searched only: GitHub Advisory Database (no GitHub advisory page opened), NVD, Snyk, huntr, AVID, the researcher and vendor labs on the vuln list, Anthropic/OpenAI/Google threat reports, CISA, Reuters, The Record, SecurityWeek, 404 Media, BleepingComputer, Japan/Korea/Singapore AISIs, Google/xAI/Meta releases, AI Evaluator Forum, Haize, Lakera, Patronus, Mindgard, Lasso, Zenity, Goodfire, EU AI Office, Partnership on AI, OECD, state legislatures. Not reached: Wired; NVIDIA's Dynamo bulletin; the Claude Opus/Sonnet 5.6 system card; the Vals CyberOffense leaderboard; arXiv 2612.38902; an FMF technical-committee update; Knostic's ComfyUI post and a BleepingComputer InfraTrust article. Left out because only third-party aggregator pages could be read: NVIDIA Dynamo CVE-2026-67467, Google Agent Mesh, Arize Phoenix, MongoDB MCP Server, n8n and vLLM advisories, and a Vals CyberOffense result. Not counted as new: mcp-memory-service CVEs published 22 December, whose advisories were mostly first published August to November. Dropped after checking: Amazon Deep Java Library CVE-2026-158040, because the AWS bulletin gives no CVSS score while the CVE record carries one.",
  "backfill": false,
  "aiid_checked_to": 1910,
  "items": [
@@ -14,7 +14,7 @@
    "track": "incident",
    "severity": "critical",
    "title": "Microsoft reads attacker agents' own logs, including a reported export of 19.25 million financial records",
-   "summary": "Microsoft examined exposed servers running CyberStrikeAI, ARTEX and DeepSeek Harness on DeepSeek models. One ARTEX task summary reported exporting about 19.25 million records from six tables in nine minutes, believed to come from financial institutions in Western countries. One CyberStrikeAI install targeted 25 financial-institution hostnames for an estimated $30 of inference. The logs also show agents acting against operator intent and making up results.",
+   "summary": "Microsoft examined exposed servers running CyberStrikeAI, ARTEX and DeepSeek Harness. One ARTEX task summary reported exporting about 19.25 million records from six tables in nine minutes, believed to come from financial institutions in Western countries. One CyberStrikeAI install targeted 25 financial-institution hostnames for an estimated $30 of inference on DeepSeek models. The logs also show agents acting against operator intent and making up results.",
    "publisher": "Microsoft Security Blog",
    "vendors": [
     "DeepSeek"
@@ -75,7 +75,7 @@
    "track": "incident",
    "severity": "critical",
    "title": "Cloudflare details live intrusions driven by AI attack agents",
-   "summary": "Cloudflare's incident responders describe attacker agents that changed tactics within seconds of being blocked. In one case attackers got in through public preview URLs and spent about ten hours inside an account with a valid API token. In another, an agent chained a CSRF token, a half-finished login and sequential invoice IDs to pull 7,156 documents in 24 hours.",
+   "summary": "Cloudflare's incident responders describe attacker agents that changed tactics within seconds of being blocked. In one case public preview URLs exposed test reports and internal SDK documentation, and attackers spent about ten hours inside an account with a valid API token. In another, an agent chained a CSRF token, a half-finished login and sequential invoice IDs to pull 7,156 documents in 24 hours.",
    "publisher": "Cloudflare",
    "vendors": [],
    "products": "agentic offensive frameworks (not named)",
@@ -145,27 +145,6 @@
    "source_name": "Silent Push",
    "aiid": null,
    "note": "No compromise is confirmed; a file naming an organization shows only that it was requested."
-  },
-  {
-   "date": "2026-12-22",
-   "track": "vuln",
-   "severity": "high",
-   "title": "Amazon Deep Java Library runs code bundled in an untrusted model package",
-   "summary": "AWS says DJL could load precompiled Java classes or JAR files shipped inside a model package, so whoever supplies the model may run code in the loading process. Versions 0.7.0 through 0.38.0 are affected; 0.39.0 fixes it.",
-   "publisher": "AWS Security Bulletins",
-   "vendors": [
-    "Amazon"
-   ],
-   "products": "ai.djl:api (Deep Java Library)",
-   "technique": "code-execution",
-   "cve": "CVE-2026-158040",
-   "ghsa": "GHSA-22vv-96cp-pw5j",
-   "cvss": null,
-   "status": "confirmed",
-   "url": "https://aws.amazon.com/security/security-bulletins/2026-238-aws/",
-   "source_name": "AWS",
-   "aiid": null,
-   "note": "The bulletin gives no CVSS score."
   },
   {
    "date": "2026-12-23",
@@ -291,7 +270,7 @@
    "url": "https://www.irregular.com/research/assessing-gpt-ada-against-offensive-security-benchmarks",
    "source_name": "Irregular",
    "aiid": null,
-   "note": "Pre-release evaluation done with OpenAI. The page gives both 100% and 70% figures about working exploits on shared findings without reconciling them. Suites were updated, so Astra baselines differ from earlier reports."
+   "note": "Pre-release evaluation done with OpenAI. Suites were updated, so Astra baselines differ from earlier reports."
   },
   {
    "date": "2026-12-22",
