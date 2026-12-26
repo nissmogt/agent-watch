@@ -94,7 +94,7 @@
 "track": "incident",
 "severity": "critical",
 "title": "ARTEX agent campaigns probed 51 US government bodies and broke into defense suppliers",
-"summary": "The Register reports SOCRadar findings from exposed operator directories: AI agents run through ARTEX probed, and in some cases attacked, 51 US government organisations. Three defense suppliers were breached, including a firearms maker that lost 12 GB of backups and files. One agent registered on a Defense Department development platform by posing as an Air Force colonel. In campaigns with task data, agents had been told the work was an authorised test.",
+"summary": "The Register reports SOCRadar findings from exposed operator directories: AI agents run through ARTEX probed, and in some cases attacked, 51 US government organisations. Defense suppliers were breached, including a firearms maker that lost 12 GB of backups and files. One agent registered on a Defense Department development platform by posing as an Air Force colonel. In campaigns with task data, agents had been told the work was an authorised test.",
 "publisher": "The Register",
 "vendors": [
 "DeepSeek"
