@@ -3,32 +3,6 @@
 "items": [
 {
 "date": "2026-12-26",
-"track": "incident",
-"severity": "critical",
-"title": "North Korean FaceStealer hackers reportedly used four US chatbots across crypto-theft intrusions",
-"summary": "The Wall Street Journal, as relayed by The Next Web, reports that North Korean operators used Gemini, ChatGPT, Claude and Grok at nearly every stage of the FaceStealer operation. Chat titles point to help with password-capturing malware, fake meeting links and access to wallets and messaging apps. Some requests were refused and the hackers tried workarounds. The report cites files taken from more than 1,400 victims, and the FBI puts stolen cryptocurrency at over $400 million.",
-"publisher": "The Next Web",
-"vendors": [
-"Google",
-"OpenAI",
-"Anthropic",
-"xAI"
-],
-"products": "Gemini, ChatGPT, Claude, Grok",
-"technique": "ai-assisted-intrusion",
-"cve": "",
-"ghsa": "",
-"cvss": null,
-"status": "reported",
-"url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
-"source_name": "The Next Web",
-"aiid": null,
-"note": "Secondary account of a Wall Street Journal analysis published 25 December; the WSJ article was not opened and The Next Web says it did not verify the data. The loss total covers the whole operation and is not attributed to AI. Anthropic and OpenAI said they had closed linked accounts earlier in 2026.",
-"id": "2026-12-26/2026-12-26-north-korean-facestealer-hackers-reportedly-used",
-"added": "2026-12-26"
-},
-{
-"date": "2026-12-26",
 "track": "vuln",
 "severity": "high",
 "title": "Sdcb Chats stored XSS via uploaded HTML can steal session tokens",
@@ -71,6 +45,32 @@
 "aiid": null,
 "note": "Read from vuln.today; VulnCheck CVSS 4.0 8.7. VulnCheck's public date is reported as 2026-12-25. The GHSA id comes from EchelonGraph's page for the same CVE.",
 "id": "2026-12-26/2026-12-26-sdcb-chats-default-encryption-key-allows-unauthe",
+"added": "2026-12-26"
+},
+{
+"date": "2026-12-26",
+"track": "incident",
+"severity": "high",
+"title": "North Korean FaceStealer hackers reportedly used four US chatbots across crypto-theft intrusions",
+"summary": "The Wall Street Journal, as relayed by The Next Web, reports that North Korean operators used Gemini, ChatGPT, Claude and Grok at nearly every stage of the FaceStealer operation. Chat titles point to help with password-capturing malware, fake meeting links and access to wallets and messaging apps. Some requests were refused and the hackers tried workarounds. The report cites files taken from more than 1,400 victims, and the FBI puts stolen cryptocurrency at over $400 million.",
+"publisher": "The Next Web",
+"vendors": [
+"Google",
+"OpenAI",
+"Anthropic",
+"xAI"
+],
+"products": "Gemini, ChatGPT, Claude, Grok",
+"technique": "ai-assisted-intrusion",
+"cve": "",
+"ghsa": "",
+"cvss": null,
+"status": "reported",
+"url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+"source_name": "The Next Web",
+"aiid": null,
+"note": "Secondary account of a Wall Street Journal analysis published 25 December; the WSJ article was not opened and The Next Web says it did not verify the data. The loss total covers the whole operation and is not attributed to AI. Anthropic and OpenAI said they had closed linked accounts earlier in 2026.",
+"id": "2026-12-26/2026-12-26-north-korean-facestealer-hackers-reportedly-used",
 "added": "2026-12-26"
 },
 {
