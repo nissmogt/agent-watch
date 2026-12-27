@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-26",
+ "run_at": "2026-12-26T18:05:00-08:00",
+ "window_from": "2026-12-25",
+ "window_to": "2026-12-26",
+ "title": "North Korean FaceStealer hackers reportedly used four US chatbots in crypto-theft intrusions",
+ "summary": "The Next Web, relaying a Wall Street Journal analysis, reported that North Korea's FaceStealer operators used Gemini, ChatGPT, Claude and Grok across intrusions that took files from more than 1,400 victims (critical). Eight high-severity advisories covered AI agent tooling, including an ai-jail sandbox escape, shell command execution in the Magnitude and Crush coding agents, and SSRF in fetch-mcp.",
+ "sources_note": "Read: AI Incident Database home page and record 1910 (nothing above 1910 listed, no new record opened), OpenAI misalignment reports index, MITRE ATLAS changelog, one OECD AIM record, The Hacker News, Security Affairs, The Next Web, Cloud Security Alliance briefings; CVE Brief, cve.day (25 Dec page 1 only), NotCVE, OpenCVE, CVEFeed, vulnpocalypse.ch, vuln.today, EchelonGraph, VulnCheck pages, GitLab Advisory Database index (partial); UK AISI, US CAISI, Irregular (mostly), METR, Apollo, FAR.AI, Palisade, Dreadnode, Epoch, Scale, Vals AI, Anthropic system cards, arXiv cs.AI and cs.CR listings (partial), Singapore AISI, Redwood, Transluce, SecureBio, AVERI, Frontier Model Forum, OWASP GenAI, Noma, HiddenLayer. Searched only: GitHub Advisory Database (no in-window GitHub advisory page opened; vuln items are cited from CVE mirrors of VulnCheck records), OSV.dev, NVD, huntr, Snyk, the researcher and vendor labs on the vuln list, AIAAIC, AVID, CISA, Google and Microsoft threat intelligence, Anthropic threat intelligence, Reuters, Wired, The Record, SecurityWeek, 404 Media, Japan and Korea AISIs, Cisco Foundation AI, OpenAI/Google/xAI/Meta releases, Gray Swan, Lakera, Promptfoo, Patronus, AIUC, Haize, Mindgard, Lasso, Zenity, Scale AI, SaferAI, MLCommons, Partnership on AI, OECD, AI Evaluator Forum, FLI, EU AI Office, state legislatures. Not reached: cve.day pages 2-3 for 25 Dec and its 26 Dec listing, cve.now 26 Dec archive, the ai-jail GitHub advisory, a VulnCheck Sdcb advisory, the Wall Street Journal original, AIID incident list views, OECD AIM date listing, Goodfire research index, arXiv 2612.31460. Left out: an Anthropic post on a speed-limit pilot for AI R&D (page not opened), and super-agent-party CVE-2026-160136, dated 27 Dec UTC by its source.",
+ "backfill": false,
+ "aiid_checked_to": 1910,
+ "items": [
+  {
+   "date": "2026-12-26",
+   "track": "incident",
+   "severity": "critical",
+   "title": "North Korean FaceStealer hackers reportedly used four US chatbots across crypto-theft intrusions",
+   "summary": "The Wall Street Journal, as relayed by The Next Web, reports that North Korean operators used Gemini, ChatGPT, Claude and Grok at nearly every stage of the FaceStealer operation. Chat titles point to help with password-capturing malware, fake meeting links and access to wallets and messaging apps. Some requests were refused and the hackers tried workarounds. The report cites files taken from more than 1,400 victims, and the FBI puts stolen cryptocurrency at over $400 million.",
+   "publisher": "The Next Web",
+   "vendors": [
+    "Google",
+    "OpenAI",
+    "Anthropic",
+    "xAI"
+   ],
+   "products": "Gemini, ChatGPT, Claude, Grok",
+   "technique": "ai-assisted-intrusion",
+   "cve": "",
+   "ghsa": "",
+   "cvss": null,
+   "status": "reported",
+   "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+   "source_name": "The Next Web",
+   "aiid": null,
+   "note": "Secondary account of a Wall Street Journal analysis published 25 December; the WSJ article was not opened and The Next Web says it did not verify the data. The loss total covers the whole operation and is not attributed to AI. Anthropic and OpenAI said they had closed linked accounts earlier in 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "track": "vuln",
+   "severity": "high",
+   "title": "ai-jail agent sandbox can be escaped through unprotected Git metadata paths",
+   "summary": "In ai-jail 3.8.0 up to 3.10.2, a tool for sandboxing AI coding agents, the Git metadata protection option leaves some .git paths writable. A sandboxed process can redirect Git metadata and plant settings, aliases or hooks that run on the host. Version 3.10.2 fixes it.",
+   "publisher": "NotCVE",
+   "vendors": [
+    "akitaonrails"
+   ],
+   "products": "ai-jail (cargo)",
+   "technique": "sandbox-escape",
+   "cve": "CVE-2026-160020",
+   "ghsa": "GHSA-xhv7-ff72-4jx9",
+   "cvss": 8.6,
+   "status": "confirmed",
+   "url": "https://notcve.org/cve/CVE-2026-160020",
+   "source_name": "NotCVE",
+   "aiid": null,
+   "note": "Read from NotCVE's copy of the VulnCheck CVE record; CVSS 4.0. The GHSA id is as listed there; the GitHub page itself could not be fetched."
+  },
+  {
+   "date": "2026-12-25",
+   "track": "vuln",
+   "severity": "high",
+   "title": "Magnitude coding agent's local service lets web pages run shell commands",
+   "summary": "Magnitude CLI before 0.1.4 accepts null and file origins in its local service. A malicious web page can use a sandboxed frame to read the service instance ID and call its bash operation, running commands as the user. Fixed in 0.1.4.",
+   "publisher": "OpenCVE",
+   "vendors": [
+    "Magnitude"
+   ],
+   "products": "@magnitudedev/cli (npm)",
+   "technique": "code-execution",
+   "cve": "CVE-2026-160023",
+   "ghsa": "",
+   "cvss": 8.7,
+   "status": "confirmed",
+   "url": "https://app.opencve.io/cve/CVE-2026-160023",
+   "source_name": "OpenCVE",
+   "aiid": null,
+   "note": "Read from OpenCVE; CVSS 4.0 8.7 (3.1: 8.8). That Magnitude is a coding agent comes from a search listing of its repository, not the CVE page."
+  },
+  {
+   "date": "2026-12-25",
+   "track": "vuln",
+   "severity": "high",
+   "title": "fetch-mcp server's SSRF guard misses redirects to literal IP addresses",
+   "summary": "In @yawlabs/fetch-mcp 0.3.0 up to 0.7.1, redirects to a literal IP address skip validation. An attacker using prompt injection could steer the MCP server's fetches to loopback, private or cloud metadata addresses and expose credentials or internal services. Fixed in 0.7.1.",
+   "publisher": "vulnpocalypse.ch",
+   "vendors": [
+    "YawLabs"
+   ],
+   "products": "@yawlabs/fetch-mcp (npm)",
+   "technique": "data-exposure",
+   "cve": "CVE-2026-159632",
+   "ghsa": "GHSA-5rr2-84x3-mw4g",
+   "cvss": 8.3,
+   "status": "confirmed",
+   "url": "https://vulnpocalypse.ch/cve/CVE-2026-159632",
+   "source_name": "vulnpocalypse.ch",
+   "aiid": null,
+   "note": "Read from a CVE mirror of the VulnCheck record; CVSS 4.0 8.3 (3.1: 7.4)."
+  },
+  {
+   "date": "2026-12-26",
+   "track": "vuln",
+   "severity": "high",
+   "title": "llm-d-router sidecar can be memory-exhausted by unauthenticated long prompts",
+   "summary": "llm-d-router 0.4.0 through 1.1.0 buffers prefill responses in its pd-sidecar without a size limit. An unauthenticated attacker sending long prompts that request prompt log-probabilities can get the sidecar pod killed for running out of memory, failing routed inference requests.",
+   "publisher": "CVEFeed",
+   "vendors": [
+    "llm-d"
+   ],
+   "products": "llm-d-router",
+   "technique": "denial-of-service",
+   "cve": "CVE-2026-160128",
+   "ghsa": "",
+   "cvss": 8.7,
+   "status": "confirmed",
+   "url": "https://cvefeed.io/vuln/detail/CVE-2026-160128",
+   "source_name": "CVEFeed",
+   "aiid": null,
+   "note": "Read from CVEFeed's copy of the VulnCheck record; CVSS 4.0 8.7 (3.1: 7.5)."
+  },
+  {
+   "date": "2026-12-26",
+   "track": "vuln",
+   "severity": "high",
+   "title": "Sdcb Chats default encryption key allows unauthenticated file downloads",
+   "summary": "Sdcb Chats, a self-hosted LLM chat application, before 1.17.1.811 ships a public placeholder encryption password. Where it was not replaced, an unauthenticated attacker can forge file links and download uploaded and generated files. Fixed in 1.17.1.811.",
+   "publisher": "vuln.today",
+   "vendors": [
+    "Sdcb"
+   ],
+   "products": "Sdcb Chats",
+   "technique": "data-exposure",
+   "cve": "CVE-2026-160392",
+   "ghsa": "GHSA-wh2r-mg7g-4gfr",
+   "cvss": 8.7,
+   "status": "confirmed",
+   "url": "https://vuln.today/cve/CVE-2026-160392",
+   "source_name": "vuln.today",
+   "aiid": null,
+   "note": "Read from vuln.today; VulnCheck CVSS 4.0 8.7. VulnCheck's public date is reported as 2026-12-25. The GHSA id comes from EchelonGraph's page for the same CVE."
+  },
+  {
+   "date": "2026-12-26",
+   "track": "vuln",
+   "severity": "high",
+   "title": "Sdcb Chats stored XSS via uploaded HTML can steal session tokens",
+   "summary": "Before 1.17.1.811, the self-hosted LLM chat app trusts the content type a client supplies for an upload and serves HTML inline. A signed-in basic user can upload a page that, when a victim opens it, reads their session token and calls the API as them, including as an administrator.",
+   "publisher": "vuln.today",
+   "vendors": [
+    "Sdcb"
+   ],
+   "products": "Sdcb Chats",
+   "technique": "credential-theft",
+   "cve": "CVE-2026-160393",
+   "ghsa": "",
+   "cvss": 8.5,
+   "status": "confirmed",
+   "url": "https://vuln.today/cve/CVE-2026-160393",
+   "source_name": "vuln.today",
+   "aiid": null,
+   "note": "Read from vuln.today; VulnCheck CVSS 4.0 8.5."
+  },
+  {
+   "date": "2026-12-26",
+   "track": "vuln",
+   "severity": "high",
+   "title": "Jarvis Registry agent proxy path traversal reaches other agent runtimes",
+   "summary": "Jarvis Registry, from asc0.3.0 before asc0.6.0, appends a request path to agent base URLs without normalizing it. A user holding the A2A proxy scope can send encoded dot segments to reach other Foundry projects or AgentCore runtimes under the registry's federation credentials.",
+   "publisher": "vulnpocalypse.ch",
+   "vendors": [
+    "ASCENDING"
+   ],
+   "products": "jarvis-registry",
+   "technique": "auth-bypass",
+   "cve": "CVE-2026-160207",
+   "ghsa": "",
+   "cvss": 8.4,
+   "status": "confirmed",
+   "url": "https://vulnpocalypse.ch/cve/CVE-2026-160207",
+   "source_name": "vulnpocalypse.ch",
+   "aiid": null,
+   "note": "Read from a CVE mirror of the VulnCheck record; CVSS 4.0 8.4 (3.1: 8.5). A vendor advisory GHSA-3jm5-vwf4-pjwv is listed there but was not opened."
+  },
+  {
+   "date": "2026-12-26",
+   "track": "vuln",
+   "severity": "high",
+   "title": "Crush coding agent can auto-run commands planted in a repository's filenames",
+   "summary": "Crush before 1.2.0 checks git grep flags before the shell expands glob patterns. A repository author can commit a specially named file that expands into an option running a command when the agent executes the auto-approved search. Fixed in 1.2.0.",
+   "publisher": "vulnpocalypse.ch",
+   "vendors": [
+    "Charmbracelet"
+   ],
+   "products": "Crush",
+   "technique": "code-execution",
+   "cve": "CVE-2026-160396",
+   "ghsa": "",
+   "cvss": 7.3,
+   "status": "confirmed",
+   "url": "https://vulnpocalypse.ch/cve/CVE-2026-160396",
+   "source_name": "vulnpocalypse.ch",
+   "aiid": null,
+   "note": "Read from a CVE mirror of the VulnCheck record; CVSS 4.0 7.3 (3.1: 7.0)."
+  },
+  {
+   "date": "2026-12-26",
+   "track": "vuln",
+   "severity": "medium",
+   "title": "Future AGI MCP connector OAuth callback allows reflected script injection",
+   "summary": "Future AGI before 1.64.0, a platform for evaluating and running AI agents, renders an error parameter unescaped in its MCP connector OAuth callback. An unauthenticated attacker can craft a callback link that runs script in the API origin when a user opens it.",
+   "publisher": "OpenCVE",
+   "vendors": [
+    "Future AGI"
+   ],
+   "products": "Future AGI",
+   "technique": "other",
+   "cve": "CVE-2026-160107",
+   "ghsa": "",
+   "cvss": 5.3,
+   "status": "confirmed",
+   "url": "https://app.opencve.io/cve/CVE-2026-160107",
+   "source_name": "OpenCVE",
+   "aiid": null,
+   "note": "Read from OpenCVE; CVSS 4.0 5.3 (3.1: 6.1)."
+  },
+  {
+   "date": "2026-12-26",
+   "track": "vuln",
+   "severity": "medium",
+   "title": "Dagu lets view-only users approve agent permission requests",
+   "summary": "Dagu workflow engine versions before 2.27.0 check only workspace visibility on agent session endpoints. A user with the viewer role can approve an agent's permission requests, answer its questions and restart sessions, queuing agent steps for execution. Upgrade to 2.27.0.",
+   "publisher": "CVEFeed",
+   "vendors": [
+    "Dagu"
+   ],
+   "products": "Dagu",
+   "technique": "auth-bypass",
+   "cve": "CVE-2026-160115",
+   "ghsa": "",
+   "cvss": 5.3,
+   "status": "confirmed",
+   "url": "https://cvefeed.io/vuln/detail/CVE-2026-160115",
+   "source_name": "CVEFeed",
+   "aiid": null,
+   "note": "Read from CVEFeed's copy of the VulnCheck record; CVSS 4.0 5.3 (3.1: 4.3). Dagu is a general workflow engine; the flaw is in its agent-session feature."
+  }
+ ]
+}

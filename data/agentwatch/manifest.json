@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-22",
- "run_at": "2026-12-22T18:12:00-08:00",
- "items": 378,
+ "updated": "2026-12-26",
+ "run_at": "2026-12-26T18:05:00-08:00",
+ "items": 389,
  "runs": [
+  {
+   "date": "2026-12-26",
+   "run_at": "2026-12-26T18:05:00-08:00",
+   "window_from": "2026-12-25",
+   "window_to": "2026-12-26",
+   "title": "North Korean FaceStealer hackers reportedly used four US chatbots in crypto-theft intrusions",
+   "summary": "The Next Web, relaying a Wall Street Journal analysis, reported that North Korea's FaceStealer operators used Gemini, ChatGPT, Claude and Grok across intrusions that took files from more than 1,400 victims (critical). Eight high-severity advisories covered AI agent tooling, including an ai-jail sandbox escape, shell command execution in the Magnitude and Crush coding agents, and SSRF in fetch-mcp.",
+   "sources_note": "Read: AI Incident Database home page and record 1910 (nothing above 1910 listed, no new record opened), OpenAI misalignment reports index, MITRE ATLAS changelog, one OECD AIM record, The Hacker News, Security Affairs, The Next Web, Cloud Security Alliance briefings; CVE Brief, cve.day (25 Dec page 1 only), NotCVE, OpenCVE, CVEFeed, vulnpocalypse.ch, vuln.today, EchelonGraph, VulnCheck pages, GitLab Advisory Database index (partial); UK AISI, US CAISI, Irregular (mostly), METR, Apollo, FAR.AI, Palisade, Dreadnode, Epoch, Scale, Vals AI, Anthropic system cards, arXiv cs.AI and cs.CR listings (partial), Singapore AISI, Redwood, Transluce, SecureBio, AVERI, Frontier Model Forum, OWASP GenAI, Noma, HiddenLayer. Searched only: GitHub Advisory Database (no in-window GitHub advisory page opened; vuln items are cited from CVE mirrors of VulnCheck records), OSV.dev, NVD, huntr, Snyk, the researcher and vendor labs on the vuln list, AIAAIC, AVID, CISA, Google and Microsoft threat intelligence, Anthropic threat intelligence, Reuters, Wired, The Record, SecurityWeek, 404 Media, Japan and Korea AISIs, Cisco Foundation AI, OpenAI/Google/xAI/Meta releases, Gray Swan, Lakera, Promptfoo, Patronus, AIUC, Haize, Mindgard, Lasso, Zenity, Scale AI, SaferAI, MLCommons, Partnership on AI, OECD, AI Evaluator Forum, FLI, EU AI Office, state legislatures. Not reached: cve.day pages 2-3 for 25 Dec and its 26 Dec listing, cve.now 26 Dec archive, the ai-jail GitHub advisory, a VulnCheck Sdcb advisory, the Wall Street Journal original, AIID incident list views, OECD AIM date listing, Goodfire research index, arXiv 2612.31460. Left out: an Anthropic post on a speed-limit pilot for AI R&D (page not opened), and super-agent-party CVE-2026-160136, dated 27 Dec UTC by its source.",
+   "backfill": false,
+   "count": 11,
+   "by_severity": {
+    "critical": 1,
+    "high": 8,
+    "medium": 2,
+    "low": 0,
+    "info": 0
+   }
+  },
   {
    "date": "2026-12-22",
    "run_at": "2026-12-22T18:12:00-08:00",
