@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-26",
- "run_at": "2026-12-26T18:05:00-08:00",
- "items": 418,
+ "updated": "2026-12-27",
+ "run_at": "2026-12-27T18:20:00-08:00",
+ "items": 437,
  "runs": [
+  {
+   "date": "2026-12-27",
+   "run_at": "2026-12-27T18:20:00-08:00",
+   "window_from": "2026-12-26",
+   "window_to": "2026-12-27",
+   "title": "Orlando Health says the ARTEX AI hacking tool caused its hospital IT outage",
+   "summary": "Orlando Health said in a website update that attackers using the ARTEX agentic hacking tool caused its IT outage (critical), and Reuters relayed a Caixin report that an attack described as AI-powered hit more than 50 Chinese payment firms through bank-linked business software (high). New CVEs rated critical covered an unauthenticated agent-orchestrator terminal WebSocket, an OpenCOOP plugin exposing MCP file tools, and code execution in the dots.ocr Gradio demo; six more high-severity advisories hit AI tooling including aegra, ESPnet and Skyvern.",
+   "sources_note": "Read: AI Incident Database home page and record 1910 (nothing above 1910 listed, no new record opened); BleepingComputer, Business Recorder and Asharq Al-Awsat (Reuters wire), TechCrunch roundup, The Hacker News December archive, 404 Media, Nightingale dashboard, Cloud Security Alliance briefings for 26 Dec; cve.now daily archives (26 Dec complete, 27 Dec pages 1-8 of 12), cve.day, vulnpocalypse.ch, cvefeed.io latest page 1, Sonatype; UK AISI, METR, Irregular (partial), Apollo, FAR.AI, Palisade (partial), Dreadnode DreadIndex, Epoch AI, Scale Labs, Japan and Singapore AISIs, Vals AI, Cisco Foundation AI, Anthropic system cards, OpenAI Deployment Safety Hub, arXiv cs.AI and cs.CR listings (no 26-27 Dec listing yet), Redwood, Transluce, SecureBio, AVERI, Gray Swan, US CAISI, Frontier Model Forum, MLCommons, OECD.AI, OWASP GenAI, Zenity, Lakera, HiddenLayer, Mindgard, Goodfire, Partnership on AI, FLI. Searched only: GitHub Advisory Database (its list page returned a stale copy; vuln items are cited from CVE mirror pages and the linked GitHub and VulnCheck advisories were not read), OSV.dev, NVD, GitLab, huntr, Snyk, the researcher and vendor labs on the vuln list, AIAAIC, OECD AIM, MITRE ATLAS, AVID, Anthropic, OpenAI and Google threat intelligence, Microsoft Threat Intelligence, CISA, Wired, The Record, Korea AISI, Google/xAI/Meta releases, Haize, Promptfoo, Patronus, AIUC, Lasso, Noma, EU AI Office, AI Evaluator Forum, state legislatures. Not reached: the Reuters and Caixin originals on the Chinese payment-firm attack, TechCrunch 26 Dec on North Korean AI crypto hacks, cve.now 27 Dec pages 9-12, cvefeed.io page 2, the aegra, big-AGI, OpenCOOP and ESPnet repository advisories, Dreadnode research index, the Latent Space Goodfire interview, CSA 27 Dec briefing. Left out: beads CVE-2026-160197 (page does not show it is AI tooling), a blogger's report of an autonomous agent probing his app (attribution unverified), and Goodfire reward-hacking probe figures from a 26 Dec interview that could not be opened.",
+   "backfill": false,
+   "count": 19,
+   "by_severity": {
+    "critical": 4,
+    "high": 7,
+    "medium": 8,
+    "low": 0,
+    "info": 0
+   }
+  },
   {
    "date": "2026-12-26",
    "run_at": "2026-12-26T18:05:00-08:00",
