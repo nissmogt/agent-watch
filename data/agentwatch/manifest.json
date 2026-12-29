@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-27",
- "run_at": "2026-12-27T18:20:00-08:00",
- "items": 437,
+ "updated": "2026-12-28",
+ "run_at": "2026-12-28T18:25:00-08:00",
+ "items": 446,
  "runs": [
+  {
+   "date": "2026-12-28",
+   "run_at": "2026-12-28T18:25:00-08:00",
+   "window_from": "2026-12-27",
+   "window_to": "2026-12-28",
+   "title": "Singapore police and CSA say AI attack frameworks, notably ARTEX, were used in recent data breaches",
+   "summary": "Singapore's police and Cyber Security Agency said overseas attackers used agentic offensive frameworks, ARTEX in particular, in the recent run of local data breaches (critical), and Group-IB described AI agents logging access to 37 systems in a campaign against Uzbekistan (high). New CVE records cover a critical root-password takeover in the Magic AI low-code platform, plus high-rated flaws in its MCP module and in MaxKB.",
+   "sources_note": "Read: AI Incident Database home listing and records 1912-1913 and 1915-1920 (1911 and 1914 seen only in the listing; 1915 Coles and 1916 Kinatico left out because their reports predate the window; 1917-1920 out of scope); OECD AIM (one entry), Nightingale Collective, Anthropic threat-intelligence index, The Record, BleepingComputer, The Hacker News, SecurityWeek, CyberScoop, VentureBeat, Malay Mail, Check Point; cve.now daily archives (27 Dec pages 1-12, 28 Dec pages 1-19), cvefeed.io latest page 1, OpenCVE, Fencer, vuln.today, GitLab and Corgea (MCP SDK only), Cloud Security Alliance 28 Dec digest; UK AISI, Irregular, FAR.AI, METR, Apollo, Dreadnode home, Epoch AI, Scale AI, Japan and Singapore AISIs, Vals AI, Cisco AI blog, OpenAI Safety Hub (19 Dec cached copy), red.anthropic.com, arXiv cs.CR and cs.AI listings (newest 24-25 Dec, truncated, so 27-28 Dec papers not reached); Palisade, Redwood, Transluce, SecureBio, AVERI, AIUC, Gray Swan, Promptfoo, US CAISI, SaferAI, Frontier Model Forum, MLCommons, Partnership on AI, OECD.AI, OWASP GenAI, Noma, HiddenLayer newsroom, FLI, multistate.ai. Searched only: GitHub Advisory Database (vuln items are cited from cve.now pages; the linked GitHub and VulnCheck advisories were not read), OSV, NVD, the researcher and vendor labs on the vuln list (mostly grouped single-wording searches), AIAAIC, MITRE ATLAS, AVID, OpenAI, Google and Microsoft threat intelligence, CISA, Reuters, Wired, 404 Media, Korea AISI, xAI and Meta releases, AI Evaluator Forum, Haize, Lakera, Patronus, Mindgard, Lasso, EU AI Office, Goodfire, Zenity. Not reached: huntr, Snyk, Aim Security, the Group-IB CaravanCrawler post, the official Singapore police/CSA statement, AsiaOne, Semafor, CSA 28 Dec brief. Left out: beads CVE-2026-160197 and super-agent-party CVE-2026-160136 (record pages not reached through a search result or link), browser-use CVE-2026-105053 (fix released 10 Nov, so first disclosure likely predates the window), new CVE records whose first public disclosure predates the window (among them mistral.rs CVE-2026-160493 and -160494 and code-ollama CVE-2026-160496, whose GitHub advisories date from September, and VoiceMode CVE-2026-160699, fixed in a November release, and NoteGen CVE-2026-160859, publicly reported in a GitHub issue on 31 Oct), the Mistral Vibe sandbox intrusion (no AI exploitation reported), and Rein Security's Amazon Health AI finding (not verified this run).",
+   "backfill": false,
+   "count": 9,
+   "by_severity": {
+    "critical": 2,
+    "high": 3,
+    "medium": 3,
+    "low": 1,
+    "info": 0
+   }
+  },
   {
    "date": "2026-12-27",
    "run_at": "2026-12-27T18:20:00-08:00",
