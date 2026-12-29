@@ -5,7 +5,7 @@
  "window_to": "2026-12-28",
  "title": "Singapore police and CSA say AI attack frameworks, notably ARTEX, were used in recent data breaches",
  "summary": "Singapore's police and Cyber Security Agency said overseas attackers used agentic offensive frameworks, ARTEX in particular, in the recent run of local data breaches (critical), and Group-IB described AI agents logging access to 37 systems in a campaign against Uzbekistan (high). New CVE records cover a critical root-password takeover in the Magic AI low-code platform, plus high-rated flaws in its MCP module, NoteGen and MaxKB.",
- "sources_note": "Read: AI Incident Database home listing and records 1912-1913 and 1915-1920 (1911 and 1914 seen only in the listing; 1915 Coles and 1916 Kinatico left out because their reports predate the window; 1917-1920 out of scope); OECD AIM (one entry), Nightingale Collective, Anthropic threat-intelligence index, The Record, BleepingComputer, The Hacker News, SecurityWeek, CyberScoop, VentureBeat, Malay Mail, Check Point; cve.now daily archives (27 Dec pages 1-12, 28 Dec pages 1-19), cvefeed.io latest page 1, OpenCVE, Fencer, vuln.today, GitLab and Corgea (MCP SDK only), Cloud Security Alliance 28 Dec digest; UK AISI, Irregular, FAR.AI, METR, Apollo, Dreadnode home, Epoch AI, Scale AI, Japan and Singapore AISIs, Vals AI, Cisco AI blog, OpenAI Safety Hub (19 Dec cached copy), red.anthropic.com, arXiv cs.CR and cs.AI listings (newest 24-25 Dec, truncated, so 27-28 Dec papers not reached); Palisade, Redwood, Transluce, SecureBio, AVERI, AIUC, Gray Swan, Promptfoo, US CAISI, SaferAI, Frontier Model Forum, MLCommons, Partnership on AI, OECD.AI, OWASP GenAI, Noma, HiddenLayer newsroom, FLI, multistate.ai. Searched only: GitHub Advisory Database (vuln items are cited from cve.now pages; the linked GitHub and VulnCheck advisories were not read), OSV, NVD, the researcher and vendor labs on the vuln list (mostly grouped single-wording searches), AIAAIC, MITRE ATLAS, AVID, OpenAI, Google and Microsoft threat intelligence, CISA, Reuters, Wired, 404 Media, Korea AISI, xAI and Meta releases, AI Evaluator Forum, Haize, Lakera, Patronus, Mindgard, Lasso, EU AI Office, Goodfire, Zenity. Not reached: huntr, Snyk, Aim Security, the Group-IB CaravanCrawler post, the official Singapore police/CSA statement, AsiaOne, Semafor, CSA 28 Dec brief. Left out: beads CVE-2026-160197 and super-agent-party CVE-2026-160136 (record pages not reached through a search result or link), browser-use CVE-2026-105053 (fix released 10 Nov, so first disclosure likely predates the window), a dozen new CVE records whose first public disclosure predates the window, the Mistral Vibe sandbox intrusion (no AI exploitation reported), and Rein Security's Amazon Health AI finding (not verified this run).",
+ "sources_note": "Read: AI Incident Database home listing and records 1912-1913 and 1915-1920 (1911 and 1914 seen only in the listing; 1915 Coles and 1916 Kinatico left out because their reports predate the window; 1917-1920 out of scope); OECD AIM (one entry), Nightingale Collective, Anthropic threat-intelligence index, The Record, BleepingComputer, The Hacker News, SecurityWeek, CyberScoop, VentureBeat, Malay Mail, Check Point; cve.now daily archives (27 Dec pages 1-12, 28 Dec pages 1-19), cvefeed.io latest page 1, OpenCVE, Fencer, vuln.today, GitLab and Corgea (MCP SDK only), Cloud Security Alliance 28 Dec digest; UK AISI, Irregular, FAR.AI, METR, Apollo, Dreadnode home, Epoch AI, Scale AI, Japan and Singapore AISIs, Vals AI, Cisco AI blog, OpenAI Safety Hub (19 Dec cached copy), red.anthropic.com, arXiv cs.CR and cs.AI listings (newest 24-25 Dec, truncated, so 27-28 Dec papers not reached); Palisade, Redwood, Transluce, SecureBio, AVERI, AIUC, Gray Swan, Promptfoo, US CAISI, SaferAI, Frontier Model Forum, MLCommons, Partnership on AI, OECD.AI, OWASP GenAI, Noma, HiddenLayer newsroom, FLI, multistate.ai. Searched only: GitHub Advisory Database (vuln items are cited from cve.now pages; the linked GitHub and VulnCheck advisories were not read), OSV, NVD, the researcher and vendor labs on the vuln list (mostly grouped single-wording searches), AIAAIC, MITRE ATLAS, AVID, OpenAI, Google and Microsoft threat intelligence, CISA, Reuters, Wired, 404 Media, Korea AISI, xAI and Meta releases, AI Evaluator Forum, Haize, Lakera, Patronus, Mindgard, Lasso, EU AI Office, Goodfire, Zenity. Not reached: huntr, Snyk, Aim Security, the Group-IB CaravanCrawler post, the official Singapore police/CSA statement, AsiaOne, Semafor, CSA 28 Dec brief. Left out: beads CVE-2026-160197 and super-agent-party CVE-2026-160136 (record pages not reached through a search result or link), browser-use CVE-2026-105053 (fix released 10 Nov, so first disclosure likely predates the window), new CVE records whose first public disclosure predates the window (among them mistral.rs CVE-2026-160493 and -160494 and code-ollama CVE-2026-160496, whose GitHub advisories date from September, and VoiceMode CVE-2026-160699, fixed in a November release), the Mistral Vibe sandbox intrusion (no AI exploitation reported), and Rein Security's Amazon Health AI finding (not verified this run).",
  "backfill": false,
  "aiid_checked_to": 1920,
  "items": [
@@ -33,7 +33,7 @@
    "track": "incident",
    "severity": "high",
    "title": "Group-IB: AI agents logged access to 37 systems in a 16-hour campaign against Uzbekistan",
-   "summary": "Group-IB reported that an operator it calls CaravanCrawler set AI agents on Uzbekistan's public address space on 12-13 October, and the agents' own records show access to 37 systems, one later found to be a honeypot. The agents logged in to a hosting provider's client area with a stolen credential, then targeted Microsoft Exchange servers, recording code execution on two without a login. The tooling matches the open-source PentestCode project running GLM-5.3.",
+   "summary": "Group-IB reported that an operator it calls CaravanCrawler set AI agents on Uzbekistan's public address space starting 12 October for about 16 hours, and the agents' own records show access to 37 systems, one a honeypot. The agents logged in to a hosting provider's client area with a stolen credential, then targeted Microsoft Exchange servers, recording code execution on two without a login. The tooling matches the open-source PentestCode project running GLM-5.3.",
    "publisher": "VentureBeat",
    "vendors": [
     "Z.ai"
@@ -158,27 +158,6 @@
    "date": "2026-12-28",
    "track": "vuln",
    "severity": "medium",
-   "title": "mistral.rs media loader allows unauthenticated server-side request forgery",
-   "summary": "The image URL parser lets a remote attacker without a login make the inference server send requests to destinations of their choosing. Versions 0.8.0 to 0.8.17 are listed as affected; 0.8.18 is described as the fix.",
-   "publisher": "cve.now",
-   "vendors": [
-    "mistral.rs"
-   ],
-   "products": "mistral.rs 0.8.0 to 0.8.17",
-   "technique": "other",
-   "cve": "CVE-2026-160494",
-   "ghsa": "GHSA-wfgq-w7cq-qj7j",
-   "cvss": 6.9,
-   "status": "reported",
-   "url": "https://cve.now/CVE-2026-160494",
-   "source_name": "cve.now",
-   "aiid": null,
-   "note": "Page read on cve.now; the advisory it links was not read. The page conflicts on whether a fixed version is listed."
-  },
-  {
-   "date": "2026-12-28",
-   "track": "vuln",
-   "severity": "medium",
    "title": "ChatDev tool installation endpoint allows unauthenticated code injection",
    "summary": "The local tool creation function in the server routes can be abused remotely without logging in to inject code. Version 0.1.0 is listed as affected and no fixed version is given.",
    "publisher": "cve.now",
@@ -216,69 +195,6 @@
    "source_name": "cve.now",
    "aiid": null,
    "note": "Page read on cve.now; the advisory it links was not read. The page is inconsistent about whether public exploit code exists."
-  },
-  {
-   "date": "2026-12-28",
-   "track": "vuln",
-   "severity": "medium",
-   "title": "mistral.rs PNG handling can be used to exhaust server resources",
-   "summary": "A flaw in the PNG file handler lets a remote attacker consume excessive resources; a user action is required. Versions up to 0.8.4 are listed as affected and 0.8.18 is described as the fix.",
-   "publisher": "cve.now",
-   "vendors": [
-    "mistral.rs"
-   ],
-   "products": "mistral.rs 0.8.0 to 0.8.4",
-   "technique": "denial-of-service",
-   "cve": "CVE-2026-160493",
-   "ghsa": "GHSA-m3wp-48jr-vr4g",
-   "cvss": 5.3,
-   "status": "reported",
-   "url": "https://cve.now/CVE-2026-160493",
-   "source_name": "cve.now",
-   "aiid": null,
-   "note": "Page read on cve.now; the advisory it links was not read. The page conflicts on whether a fixed version is listed."
-  },
-  {
-   "date": "2026-12-28",
-   "track": "vuln",
-   "severity": "medium",
-   "title": "code-ollama search tool allows local OS command injection",
-   "summary": "The pattern argument of the grep search tool can inject operating system commands. The attack must be carried out locally. Versions up to 0.36.0 are affected and 0.36.1 fixes it.",
-   "publisher": "cve.now",
-   "vendors": [
-    "code-ollama"
-   ],
-   "products": "ai-action code-ollama up to 0.36.0",
-   "technique": "code-execution",
-   "cve": "CVE-2026-160496",
-   "ghsa": "GHSA-456v-xq2p-r4cj",
-   "cvss": 4.8,
-   "status": "reported",
-   "url": "https://cve.now/CVE-2026-160496",
-   "source_name": "cve.now",
-   "aiid": null,
-   "note": "Page read on cve.now; the advisory it links was not read. The record says the exploit is public; the page's exploit tracking shows none."
-  },
-  {
-   "date": "2026-12-28",
-   "track": "vuln",
-   "severity": "medium",
-   "title": "VoiceMode MCP install tools could delete or reset arbitrary directories",
-   "summary": "Two opt-in install tools accepted any install directory from the caller, which could be used to delete writable directories or discard uncommitted work in a git repository. Fixed in 9.2.0.",
-   "publisher": "cve.now",
-   "vendors": [
-    "mbailey"
-   ],
-   "products": "VoiceMode before 9.2.0 (MCP server)",
-   "technique": "destructive-action",
-   "cve": "CVE-2026-160699",
-   "ghsa": "",
-   "cvss": 4.2,
-   "status": "reported",
-   "url": "https://cve.now/CVE-2026-160699",
-   "source_name": "cve.now",
-   "aiid": null,
-   "note": "Page read on cve.now; the advisory it links was not read."
   },
   {
    "date": "2026-12-28",

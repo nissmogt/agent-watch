@@ -98,7 +98,7 @@
 "track": "incident",
 "severity": "high",
 "title": "Group-IB: AI agents logged access to 37 systems in a 16-hour campaign against Uzbekistan",
-"summary": "Group-IB reported that an operator it calls CaravanCrawler set AI agents on Uzbekistan's public address space on 12-13 October, and the agents' own records show access to 37 systems, one later found to be a honeypot. The agents logged in to a hosting provider's client area with a stolen credential, then targeted Microsoft Exchange servers, recording code execution on two without a login. The tooling matches the open-source PentestCode project running GLM-5.3.",
+"summary": "Group-IB reported that an operator it calls CaravanCrawler set AI agents on Uzbekistan's public address space starting 12 October for about 16 hours, and the agents' own records show access to 37 systems, one a honeypot. The agents logged in to a hosting provider's client area with a stolen credential, then targeted Microsoft Exchange servers, recording code execution on two without a login. The tooling matches the open-source PentestCode project running GLM-5.3.",
 "publisher": "VentureBeat",
 "vendors": [
 "Z.ai"
@@ -114,75 +114,6 @@
 "aiid": null,
 "note": "Secondary account; Group-IB's post could not be fetched. The intrusions rest on the attacker's exposed logs and shell history, and the account does not say they were independently confirmed, so this is rated high rather than critical. The date is VentureBeat's; the date of Group-IB's own post was not confirmed.",
 "id": "2026-12-28/2026-12-28-group-ib-ai-agents-logged-access-to-37-systems-i",
-"added": "2026-12-28"
-},
-{
-"date": "2026-12-28",
-"track": "vuln",
-"severity": "medium",
-"title": "VoiceMode MCP install tools could delete or reset arbitrary directories",
-"summary": "Two opt-in install tools accepted any install directory from the caller, which could be used to delete writable directories or discard uncommitted work in a git repository. Fixed in 9.2.0.",
-"publisher": "cve.now",
-"vendors": [
-"mbailey"
-],
-"products": "VoiceMode before 9.2.0 (MCP server)",
-"technique": "destructive-action",
-"cve": "CVE-2026-160699",
-"ghsa": "",
-"cvss": 4.2,
-"status": "reported",
-"url": "https://cve.now/CVE-2026-160699",
-"source_name": "cve.now",
-"aiid": null,
-"note": "Page read on cve.now; the advisory it links was not read.",
-"id": "2026-12-28/2026-12-28-voicemode-mcp-install-tools-could-delete-or-rese",
-"added": "2026-12-28"
-},
-{
-"date": "2026-12-28",
-"track": "vuln",
-"severity": "medium",
-"title": "mistral.rs PNG handling can be used to exhaust server resources",
-"summary": "A flaw in the PNG file handler lets a remote attacker consume excessive resources; a user action is required. Versions up to 0.8.4 are listed as affected and 0.8.18 is described as the fix.",
-"publisher": "cve.now",
-"vendors": [
-"mistral.rs"
-],
-"products": "mistral.rs 0.8.0 to 0.8.4",
-"technique": "denial-of-service",
-"cve": "CVE-2026-160493",
-"ghsa": "GHSA-m3wp-48jr-vr4g",
-"cvss": 5.3,
-"status": "reported",
-"url": "https://cve.now/CVE-2026-160493",
-"source_name": "cve.now",
-"aiid": null,
-"note": "Page read on cve.now; the advisory it links was not read. The page conflicts on whether a fixed version is listed.",
-"id": "2026-12-28/2026-12-28-mistral-rs-png-handling-can-be-used-to-exhaust-s",
-"added": "2026-12-28"
-},
-{
-"date": "2026-12-28",
-"track": "vuln",
-"severity": "medium",
-"title": "mistral.rs media loader allows unauthenticated server-side request forgery",
-"summary": "The image URL parser lets a remote attacker without a login make the inference server send requests to destinations of their choosing. Versions 0.8.0 to 0.8.17 are listed as affected; 0.8.18 is described as the fix.",
-"publisher": "cve.now",
-"vendors": [
-"mistral.rs"
-],
-"products": "mistral.rs 0.8.0 to 0.8.17",
-"technique": "other",
-"cve": "CVE-2026-160494",
-"ghsa": "GHSA-wfgq-w7cq-qj7j",
-"cvss": 6.9,
-"status": "reported",
-"url": "https://cve.now/CVE-2026-160494",
-"source_name": "cve.now",
-"aiid": null,
-"note": "Page read on cve.now; the advisory it links was not read. The page conflicts on whether a fixed version is listed.",
-"id": "2026-12-28/2026-12-28-mistral-rs-media-loader-allows-unauthenticated-s",
 "added": "2026-12-28"
 },
 {
@@ -229,29 +160,6 @@
 "aiid": null,
 "note": "Page read on cve.now; the advisory it links was not read. The page is inconsistent about whether public exploit code exists.",
 "id": "2026-12-28/2026-12-28-embedchain-modal-deployment-template-allows-serv",
-"added": "2026-12-28"
-},
-{
-"date": "2026-12-28",
-"track": "vuln",
-"severity": "medium",
-"title": "code-ollama search tool allows local OS command injection",
-"summary": "The pattern argument of the grep search tool can inject operating system commands. The attack must be carried out locally. Versions up to 0.36.0 are affected and 0.36.1 fixes it.",
-"publisher": "cve.now",
-"vendors": [
-"code-ollama"
-],
-"products": "ai-action code-ollama up to 0.36.0",
-"technique": "code-execution",
-"cve": "CVE-2026-160496",
-"ghsa": "GHSA-456v-xq2p-r4cj",
-"cvss": 4.8,
-"status": "reported",
-"url": "https://cve.now/CVE-2026-160496",
-"source_name": "cve.now",
-"aiid": null,
-"note": "Page read on cve.now; the advisory it links was not read. The record says the exploit is public; the page's exploit tracking shows none.",
-"id": "2026-12-28/2026-12-28-code-ollama-search-tool-allows-local-os-command",
 "added": "2026-12-28"
 },
 {
