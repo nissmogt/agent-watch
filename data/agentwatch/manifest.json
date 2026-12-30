@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-27",
- "run_at": "2026-12-27T18:20:00-08:00",
- "items": 437,
+ "updated": "2026-12-29",
+ "run_at": "2026-12-29T18:20:00-08:00",
+ "items": 472,
  "runs": [
+  {
+   "date": "2026-12-29",
+   "run_at": "2026-12-29T18:20:00-08:00",
+   "window_from": "2026-12-27",
+   "window_to": "2026-12-29",
+   "title": "Singapore police and CSA say AI attack frameworks such as ARTEX were used in recent data breaches",
+   "summary": "Singapore police and the Cyber Security Agency said overseas actors used agentic offensive frameworks, chiefly ARTEX, in a run of breaches including NHG Health (critical), and VulnCheck listed the CVSS 10.0 UI-TARS MCP server flaw as exploited while three npm packages remain unpatched (critical). Mistral disclosed an intrusion into some Vibe agent sandboxes and Group-IB described AI agents breaking into systems across Uzbekistan (both high); critical CVEs also hit the Pulumi MCP server, Multica Desktop, NocoBase's AI plugin, jiuwenswarm, Rasa and CoAI.",
+   "sources_note": "Read: AI Incident Database home page and records 1909 and 1912-1920 (no in-scope record with in-window reports; 1921 showed only navigation); Malay Mail, BleepingComputer and SecurityWeek articles, The Hacker News home and articles, Group-IB, Elastic Security Labs, FortiGuard, Check Point, CSA Labs daily for 28 Dec, Transluce, Nightingale (first half), OECD AIM (one entry), AIAAIC (one truncated page); cve.now archives for 28 and 29 Dec (page 1 only), cve.day 29 Dec page 1, vulnerable.now 28 and 29 Dec page 1, cvefeed.io latest page 1, cve-daily-brief issues 187-188; Irregular, METR, UK AISI, FAR.AI, Apollo, Dreadnode, Epoch AI, Scale, Palisade (blog for capability, home page for evaluator), Cisco AI blog, US CAISI, Japan AISI, Anthropic alignment blog, OpenAI Deployment Safety Hub (stale copy), arXiv cs.AI listings (partial) and cs.CR listings (stored copies only to 25 Dec), Redwood, SecureBio, AVERI, Gray Swan, Promptfoo, Patronus, Vals AI, AIUC, Mindgard, Lasso, Zenity, HiddenLayer, Noma, Goodfire, SaferAI, FLI, Frontier Model Forum, MLCommons, Partnership on AI, OWASP GenAI, EU AI Office (one page), California and New York bill pages. Searched only: GitHub Advisory Database (no advisory page read; vuln items are cited from CVE mirror pages and The Hacker News, and the underlying GitHub or VulnCheck advisories were not read), OSV.dev, NVD, GitLab, huntr, Snyk, all researcher and vendor labs on the vuln list, MITRE ATLAS, AVID, Anthropic, OpenAI, Google and Microsoft threat intelligence, CISA, Reuters, Wired, The Record, 404 Media, Korea and Singapore AISIs, xAI, Meta and Google releases, Haize, Lakera, OECD, AI Evaluator Forum. Not reached: cve.now, cve.day and vulnerable.now pages beyond the first for 28-29 Dec and cve.now 27 Dec (so some 28-29 Dec CVEs were not reviewed), several CVE records and repository advisories (langroid, ccglass, fastmcp), the CSA Singapore advisory page, an etnews article, a Security Affairs newsletter, CSA Labs 29 Dec, arXiv 2612.45258 itself (rate-limited; EvilBench is cited from ArXivSignals), the EvilBench repository, Palisade and Goodfire blog indexes. Left out: China's draft AI law (no evaluation provisions read), LiteLLM December advisories and other CVEs first published before the window, DataEase SQLBot (stamped 30 Dec UTC), and leads seen only in a third-party digest (Google DeepMind cryptanalysis safeguards, Qihoo 360 on ARTEX) whose originals were not opened.",
+   "backfill": false,
+   "count": 35,
+   "by_severity": {
+    "critical": 8,
+    "high": 17,
+    "medium": 7,
+    "low": 1,
+    "info": 2
+   }
+  },
   {
    "date": "2026-12-27",
    "run_at": "2026-12-27T18:20:00-08:00",
