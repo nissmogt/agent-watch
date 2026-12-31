@@ -4,15 +4,15 @@
  "window_from": "2026-12-29",
  "window_to": "2026-12-30",
  "title": "Spain's Guardia Civil arrests suspect in DGT traffic authority hack and cites signs of an offensive AI tool",
- "summary": "Spain's Guardia Civil arrested a suspect in the cyberattack on the DGT traffic authority and said there were signs of an offensive AI tool (critical), and SOCRadar reported an operator, likely aided by an AI agent, obtaining sessions on 94 Citrix NetScaler endpoints (high). High-severity flaws were disclosed in the Amazon Q Business browser extension, Hermes Agent's dashboard, BentoML and several MCP servers.",
- "sources_note": "Read: AI Incident Database home page and records 1921-1923 (none in scope; no record above 1923 found by search or link), AIAAIC repository (first part, undated), MITRE ATLAS changelog, Guardia Civil, SOCRadar, The Hacker News, SecurityWeek, The Record, Check Point weekly report, TNW, Nightingale, Transluce; CVE mirror pages cve.day 29-30 Dec (first page only) and cve.now 29 Dec (first 30 of 782), plus individual cve.now, cve.day, cvefeed.io, vulnerable.now, Strix, releasealert.dev, openadvisories.org and HOL pages cited by items; UK AISI, US CAISI, Irregular, FAR.AI, METR, Apollo, Palisade, Dreadnode, Epoch AI, Scale, Vals AI, Cisco AI blog, Singapore and Korea AISI home pages, Google Gemini 4 Carbon pages, Redwood, Transluce, SecureBio, AVERI, Frontier Model Forum, MLCommons, Gray Swan changelog, Zenity, HiddenLayer, OWASP GenAI. Searched only: GitHub Advisory Database (no advisory page read; vuln items cite CVE mirror pages, and GHSA ids for Gmail MCP, Skyphone MCP, godot-mcp, Pulumi MCP and OpenClaw come from a third-party issue listing), OSV.dev, NVD, GitLab, huntr, Snyk, all researcher and vendor labs on the vuln list (grouped searches only), OECD AIM, AVID, Anthropic, OpenAI, Google and Microsoft threat intelligence, CISA, Wired, 404 Media, Japan AISI, OpenAI, Anthropic, xAI and Meta release pages, Goodfire, Noma, Lakera, Lasso, Mindgard, Patronus, Haize, Promptfoo, AIUC, AI Evaluator Forum, EU AI Office, FLI, SaferAI, Partnership on AI, OECD, California and New York legislatures. Not reached: the cve.now 30 Dec archive and later pages of the 29-30 Dec CVE listings (more CVEs likely unreviewed, including further Hermes Agent, MCP Registry, Paperclip and AstronRPA advisories), three GitHub advisory pages (permission prompt), CSA Labs daily for 30 Dec, Reuters, BleepingComputer security page, Help Net Security and ehandel.se articles, the DeepMind cryptanalysis safeguards post, and all arXiv abstract and listing pages (rate-limited), so arXiv 2612.47083 on evaluation awareness is unchecked. Left out: a Bloomberg report of a Google breach with stolen Gemini code (no AI use in the attack reported), CyberWarBench coverage (first reported 23 Dec), and items first published before the window. Dropped after checking: a cohere-terrarium sandbox escape (CVE-2026-61522), whose CVE record appeared on 29 Dec but which Cyera disclosed in August.",
+ "summary": "Spain's Guardia Civil arrested a suspect in the cyberattack on the DGT traffic authority and said there were signs of an offensive AI tool, and SOCRadar reported an operator, likely aided by an AI agent, obtaining sessions on 94 Citrix NetScaler endpoints (both high). High-severity flaws were disclosed in the Amazon Q Business browser extension, Hermes Agent's dashboard, BentoML and several MCP servers.",
+ "sources_note": "Read: AI Incident Database home page and records 1921-1923 (none in scope; no record above 1923 found by search or link), AIAAIC repository (first part, undated), MITRE ATLAS changelog, Guardia Civil, SOCRadar, The Hacker News, SecurityWeek, The Record, Check Point weekly report, TNW, Nightingale, Transluce; CVE mirror pages cve.day 29-30 Dec (first page only) and cve.now 29 Dec (first 30 of 782), plus individual cve.now, cve.day, cvefeed.io, vulnerable.now, Strix, releasealert.dev, openadvisories.org and HOL pages cited by items; UK AISI, US CAISI, Irregular, FAR.AI, METR, Apollo, Palisade, Dreadnode, Epoch AI, Scale, Vals AI, Cisco AI blog, Singapore and Korea AISI home pages, Google Gemini 4 Carbon pages, Redwood, Transluce, SecureBio, AVERI, Frontier Model Forum, MLCommons, Gray Swan changelog, Zenity, HiddenLayer, OWASP GenAI. Searched only: GitHub Advisory Database (no advisory page read; vuln items cite CVE mirror pages, and GHSA ids for Gmail MCP, Skyphone MCP, godot-mcp, Pulumi MCP and OpenClaw come from a third-party issue listing), OSV.dev, NVD, GitLab, huntr, Snyk, all researcher and vendor labs on the vuln list (grouped searches only), OECD AIM, AVID, Anthropic, OpenAI, Google and Microsoft threat intelligence, CISA, Wired, 404 Media, Japan AISI, OpenAI, Anthropic, xAI and Meta release pages, Goodfire, Noma, Lakera, Lasso, Mindgard, Patronus, Haize, Promptfoo, AIUC, AI Evaluator Forum, EU AI Office, FLI, SaferAI, Partnership on AI, OECD, California and New York legislatures. Not reached: the cve.now 30 Dec archive and later pages of the 29-30 Dec CVE listings (more CVEs likely unreviewed, including further Hermes Agent, MCP Registry, Paperclip and AstronRPA advisories), three GitHub advisory pages (permission prompt), CSA Labs daily for 30 Dec, Reuters, BleepingComputer security page, Help Net Security and ehandel.se articles, the DeepMind cryptanalysis safeguards post, and all arXiv abstract and listing pages (rate-limited), so arXiv 2612.47083 on evaluation awareness is unchecked. Left out: a Bloomberg report of a Google breach with stolen Gemini code (no AI use in the attack reported), CyberWarBench coverage (first reported 23 Dec), and items first published before the window. Dropped after checking: a cohere-terrarium sandbox escape (CVE-2026-61522), whose CVE record appeared on 29 Dec but which Cyera disclosed in August. Also dropped: Gmail MCP (CVE-2026-161558) and godot-mcp (CVE-2026-161559) path and code-execution flaws, whose fixes were described publicly in March and April pull requests.",
  "backfill": false,
  "aiid_checked_to": 1923,
  "items": [
   {
    "date": "2026-12-30",
    "track": "incident",
-   "severity": "critical",
+   "severity": "high",
    "title": "Spain's Guardia Civil arrests suspect in traffic authority hack, citing signs of an offensive AI tool",
    "summary": "The Guardia Civil says it arrested a man in Barcelona on 29 December over the cyberattack on the DGT, Spain's traffic authority, which disrupted its online office, mobile app, vehicle registration and ownership transfers. Investigators found signs that the attacker used an offensive AI tool that automated attack stages and ran many operations at once, and they do not rule out links to other recent attacks.",
    "publisher": "Guardia Civil",
@@ -114,27 +114,6 @@
    "date": "2026-12-29",
    "track": "vuln",
    "severity": "high",
-   "title": "Gmail MCP server lets an emailed attachment name write files outside the save folder",
-   "summary": "The download_attachment tool does not sanitize attachment filenames, so a sender can use path traversal to overwrite files such as shell startup scripts, which can lead to code execution. Versions 1.1.10 through 1.1.11 are affected.",
-   "publisher": "CVEFeed",
-   "vendors": [
-    "ArtyMcLabin"
-   ],
-   "products": "Gmail-MCP-Server",
-   "technique": "code-execution",
-   "cve": "CVE-2026-161558",
-   "ghsa": "GHSA-4rv6-4grj-vwwg",
-   "cvss": 8.8,
-   "status": "reported",
-   "url": "https://cvefeed.io/vuln/detail/CVE-2026-161558",
-   "source_name": "CVEFeed",
-   "aiid": null,
-   "note": "CVSS 3.1 score; 8.7 under CVSS 4.0. GHSA id taken from a third-party GitHub issue listing; the advisory was not read."
-  },
-  {
-   "date": "2026-12-29",
-   "track": "vuln",
-   "severity": "high",
    "title": "Skyphone MCP app launcher allows command injection on a connected Android device",
    "summary": "App names passed to launch_app reach an adb command unsanitized. Someone who steers the agent through screen content, notifications or web pages could run commands on the device. Version 0.3.5 fixes it.",
    "publisher": "Strix",
@@ -153,27 +132,6 @@
    "note": "CVSS 4.0 score; 7.5 under CVSS 3.1. GHSA id from a third-party GitHub issue listing; the Strix page lists two other repository advisory ids."
   },
   {
-   "date": "2026-12-29",
-   "track": "vuln",
-   "severity": "high",
-   "title": "godot-mcp can be steered by prompt injection into running planted code",
-   "summary": "Node type arguments are passed unchecked to class instantiation. An attacker who can plant a GDScript file and inject instructions into the calling agent could run code with the server user's permissions. Versions through 0.1.1 are affected.",
-   "publisher": "releasealert.dev",
-   "vendors": [
-    "Coding-Solo"
-   ],
-   "products": "godot-mcp",
-   "technique": "prompt-injection",
-   "cve": "CVE-2026-161559",
-   "ghsa": "GHSA-px54-qjqc-gmp6",
-   "cvss": 7.3,
-   "status": "reported",
-   "url": "https://releasealert.dev/cve/CVE-2026-161559",
-   "source_name": "releasealert.dev",
-   "aiid": null,
-   "note": "CVSS 4.0 score; 7.0 under CVSS 3.1. GHSA id from a third-party GitHub issue listing."
-  },
-  {
    "date": "2026-12-30",
    "track": "vuln",
    "severity": "high",
@@ -181,7 +139,7 @@
    "summary": "With the sinicloud speech provider, an on-path attacker can capture microphone audio, steal the access token or alter the text typed into the focused window. Versions 0.1.0 before 0.1.2 are affected.",
    "publisher": "cve.now",
    "vendors": [
-    "mouse-mcp"
+    "SonicloudTech"
    ],
    "products": "mouse-mcp",
    "technique": "data-exposure",

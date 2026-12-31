@@ -4,7 +4,7 @@
 {
 "date": "2026-12-30",
 "track": "incident",
-"severity": "critical",
+"severity": "high",
 "title": "Spain's Guardia Civil arrests suspect in traffic authority hack, citing signs of an offensive AI tool",
 "summary": "The Guardia Civil says it arrested a man in Barcelona on 29 December over the cyberattack on the DGT, Spain's traffic authority, which disrupted its online office, mobile app, vehicle registration and ownership transfers. Investigators found signs that the attacker used an offensive AI tool that automated attack stages and ran many operations at once, and they do not rule out links to other recent attacks.",
 "publisher": "Guardia Civil",
@@ -30,7 +30,7 @@
 "summary": "With the sinicloud speech provider, an on-path attacker can capture microphone audio, steal the access token or alter the text typed into the focused window. Versions 0.1.0 before 0.1.2 are affected.",
 "publisher": "cve.now",
 "vendors": [
-"mouse-mcp"
+"SonicloudTech"
 ],
 "products": "mouse-mcp",
 "technique": "data-exposure",
@@ -545,52 +545,6 @@
 "aiid": null,
 "note": "CVSS 4.0 score; 7.5 under CVSS 3.1. GHSA id from a third-party GitHub issue listing; the Strix page lists two other repository advisory ids.",
 "id": "2026-12-30/2026-12-29-skyphone-mcp-app-launcher-allows-command-injecti",
-"added": "2026-12-30"
-},
-{
-"date": "2026-12-29",
-"track": "vuln",
-"severity": "high",
-"title": "godot-mcp can be steered by prompt injection into running planted code",
-"summary": "Node type arguments are passed unchecked to class instantiation. An attacker who can plant a GDScript file and inject instructions into the calling agent could run code with the server user's permissions. Versions through 0.1.1 are affected.",
-"publisher": "releasealert.dev",
-"vendors": [
-"Coding-Solo"
-],
-"products": "godot-mcp",
-"technique": "prompt-injection",
-"cve": "CVE-2026-161559",
-"ghsa": "GHSA-px54-qjqc-gmp6",
-"cvss": 7.3,
-"status": "reported",
-"url": "https://releasealert.dev/cve/CVE-2026-161559",
-"source_name": "releasealert.dev",
-"aiid": null,
-"note": "CVSS 4.0 score; 7.0 under CVSS 3.1. GHSA id from a third-party GitHub issue listing.",
-"id": "2026-12-30/2026-12-29-godot-mcp-can-be-steered-by-prompt-injection-int",
-"added": "2026-12-30"
-},
-{
-"date": "2026-12-29",
-"track": "vuln",
-"severity": "high",
-"title": "Gmail MCP server lets an emailed attachment name write files outside the save folder",
-"summary": "The download_attachment tool does not sanitize attachment filenames, so a sender can use path traversal to overwrite files such as shell startup scripts, which can lead to code execution. Versions 1.1.10 through 1.1.11 are affected.",
-"publisher": "CVEFeed",
-"vendors": [
-"ArtyMcLabin"
-],
-"products": "Gmail-MCP-Server",
-"technique": "code-execution",
-"cve": "CVE-2026-161558",
-"ghsa": "GHSA-4rv6-4grj-vwwg",
-"cvss": 8.8,
-"status": "reported",
-"url": "https://cvefeed.io/vuln/detail/CVE-2026-161558",
-"source_name": "CVEFeed",
-"aiid": null,
-"note": "CVSS 3.1 score; 8.7 under CVSS 4.0. GHSA id taken from a third-party GitHub issue listing; the advisory was not read.",
-"id": "2026-12-30/2026-12-29-gmail-mcp-server-lets-an-emailed-attachment-name",
 "added": "2026-12-30"
 },
 {
