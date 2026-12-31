@@ -141,29 +141,6 @@
 "date": "2026-12-30",
 "track": "vuln",
 "severity": "medium",
-"title": "SQLBot MCP API lacks an authorization check",
-"summary": "A missing check in the MCP API's model lookup lets an unauthenticated remote caller reach data or functions by manipulating a workspace argument. Versions 1.10.0 through 1.10.4 are affected.",
-"publisher": "cve.now",
-"vendors": [
-"DataEase"
-],
-"products": "SQLBot",
-"technique": "auth-bypass",
-"cve": "CVE-2026-161588",
-"ghsa": "",
-"cvss": 6.9,
-"status": "reported",
-"url": "https://cve.now/CVE-2026-161588",
-"source_name": "cve.now",
-"aiid": null,
-"note": "Cited from a CVE mirror page; the vendor advisory was not read. A patch commit is listed but no fixed version.",
-"id": "2026-12-30/2026-12-30-sqlbot-mcp-api-lacks-an-authorization-check",
-"added": "2026-12-30"
-},
-{
-"date": "2026-12-30",
-"track": "vuln",
-"severity": "medium",
 "title": "MCPHub writes proxy passwords to world-readable temporary files",
 "summary": "Generated proxychains configuration files store proxy usernames and passwords in plaintext at predictable paths that other local users can read. The fix is in 1.3.2.",
 "publisher": "cve.now",
@@ -181,29 +158,6 @@
 "aiid": null,
 "note": "Cited from a CVE mirror page; the vendor advisory was not read. The page says 1.3.2 was not yet on the npm registry.",
 "id": "2026-12-30/2026-12-30-mcphub-writes-proxy-passwords-to-world-readable",
-"added": "2026-12-30"
-},
-{
-"date": "2026-12-30",
-"track": "vuln",
-"severity": "medium",
-"title": "MCP Registry publishers could exhaust server memory with oversized package metadata",
-"summary": "An authenticated publisher can point entries at npm, PyPI or NuGet packages with oversized metadata or READMEs and slow or interrupt the service. Versions before 1.8.57 are affected.",
-"publisher": "cve.now",
-"vendors": [
-"Model Context Protocol"
-],
-"products": "github.com/modelcontextprotocol/registry",
-"technique": "denial-of-service",
-"cve": "CVE-2026-162304",
-"ghsa": "GHSA-mhxw-4xfx-4f28",
-"cvss": 5.3,
-"status": "reported",
-"url": "https://cve.now/CVE-2026-162304",
-"source_name": "cve.now",
-"aiid": null,
-"note": "Cited from a CVE mirror page; the vendor advisory was not read. The page conflicts on whether the fixed release is out.",
-"id": "2026-12-30/2026-12-30-mcp-registry-publishers-could-exhaust-server-mem",
 "added": "2026-12-30"
 },
 {
@@ -325,29 +279,6 @@
 "date": "2026-12-30",
 "track": "vuln",
 "severity": "medium",
-"title": "Cloudpods MCP agent lets a user obtain another user's AI gateway key",
-"summary": "The LLM service does not check ownership of a gateway key id, so a logged-in user can bind someone else's key to their own agent and get it in plaintext. Versions through 4.1.0-rc.4 are affected.",
-"publisher": "cve.now",
-"vendors": [
-"Yunion"
-],
-"products": "Cloudpods",
-"technique": "credential-theft",
-"cve": "CVE-2026-162302",
-"ghsa": "",
-"cvss": 6.0,
-"status": "reported",
-"url": "https://cve.now/CVE-2026-162302",
-"source_name": "cve.now",
-"aiid": null,
-"note": "Cited from a CVE mirror page; the vendor advisory was not read.",
-"id": "2026-12-30/2026-12-30-cloudpods-mcp-agent-lets-a-user-obtain-another-u",
-"added": "2026-12-30"
-},
-{
-"date": "2026-12-30",
-"track": "vuln",
-"severity": "medium",
 "title": "capa install can send local secrets to a project-chosen MCP server",
 "summary": "A project's capabilities file can fill remote MCP server headers from local files or environment variables, sending values such as access tokens without confirmation. Versions 2.1.0 before 3.1.1 are affected.",
 "publisher": "OpenAdvisories",
@@ -409,29 +340,6 @@
 "aiid": null,
 "note": "Analysis the authors describe as speculative and heavily assumption-dependent; not a report of an observed theft.",
 "id": "2026-12-30/2026-12-30-redwood-research-theft-of-ai-know-how-even-witho",
-"added": "2026-12-30"
-},
-{
-"date": "2026-12-29",
-"track": "vuln",
-"severity": "critical",
-"title": "cohere-terrarium Python sandbox can be escaped to run code on the host",
-"summary": "The Pyodide-based sandbox does not block the ctypes module, so sandboxed code can run arbitrary JavaScript in the Node.js host process. Versions through 1.0.1 are affected; the project is archived and no fix is listed.",
-"publisher": "cve.now",
-"vendors": [
-"Cohere"
-],
-"products": "cohere-terrarium",
-"technique": "sandbox-escape",
-"cve": "CVE-2026-61522",
-"ghsa": "",
-"cvss": 9.3,
-"status": "reported",
-"url": "https://cve.now/CVE-2026-61522",
-"source_name": "cve.now",
-"aiid": null,
-"note": "Cited from a CVE mirror page; the vendor advisory was not read.",
-"id": "2026-12-30/2026-12-29-cohere-terrarium-python-sandbox-can-be-escaped-t",
 "added": "2026-12-30"
 },
 {
@@ -965,6 +873,29 @@
 "date": "2026-12-29",
 "track": "vuln",
 "severity": "medium",
+"title": "SQLBot MCP API lacks an authorization check",
+"summary": "A missing check in the MCP API's model lookup lets an unauthenticated remote caller reach data or functions by manipulating a workspace argument. Versions 1.10.0 through 1.10.4 are affected.",
+"publisher": "cve.now",
+"vendors": [
+"DataEase"
+],
+"products": "SQLBot",
+"technique": "auth-bypass",
+"cve": "CVE-2026-161588",
+"ghsa": "",
+"cvss": 6.9,
+"status": "reported",
+"url": "https://cve.now/CVE-2026-161588",
+"source_name": "cve.now",
+"aiid": null,
+"note": "Cited from a CVE mirror page; the vendor advisory was not read. A patch commit is listed but no fixed version.",
+"id": "2026-12-30/2026-12-29-sqlbot-mcp-api-lacks-an-authorization-check",
+"added": "2026-12-30"
+},
+{
+"date": "2026-12-29",
+"track": "vuln",
+"severity": "medium",
 "title": "Pulumi MCP server registry tools allow command-line flag injection",
 "summary": "A caller-supplied provider value reaches the Pulumi CLI without an end-of-options marker, letting an unauthenticated caller inject a flag, for example to write output to a chosen path. Version 0.3.0 fixes it.",
 "publisher": "cve.now",
@@ -1028,6 +959,52 @@
 "aiid": null,
 "note": "Cited from a CVE mirror page; the vendor advisory was not read.",
 "id": "2026-12-30/2026-12-29-onyx-web-connector-follows-redirects-into-intern",
+"added": "2026-12-30"
+},
+{
+"date": "2026-12-29",
+"track": "vuln",
+"severity": "medium",
+"title": "MCP Registry publishers could exhaust server memory with oversized package metadata",
+"summary": "An authenticated publisher can point entries at npm, PyPI or NuGet packages with oversized metadata or READMEs and slow or interrupt the service. Versions before 1.8.57 are affected.",
+"publisher": "cve.now",
+"vendors": [
+"Model Context Protocol"
+],
+"products": "github.com/modelcontextprotocol/registry",
+"technique": "denial-of-service",
+"cve": "CVE-2026-162304",
+"ghsa": "GHSA-mhxw-4xfx-4f28",
+"cvss": 5.3,
+"status": "reported",
+"url": "https://cve.now/CVE-2026-162304",
+"source_name": "cve.now",
+"aiid": null,
+"note": "Cited from a CVE mirror page; the vendor advisory was not read. The page conflicts on whether the fixed release is out.",
+"id": "2026-12-30/2026-12-29-mcp-registry-publishers-could-exhaust-server-mem",
+"added": "2026-12-30"
+},
+{
+"date": "2026-12-29",
+"track": "vuln",
+"severity": "medium",
+"title": "Cloudpods MCP agent lets a user obtain another user's AI gateway key",
+"summary": "The LLM service does not check ownership of a gateway key id, so a logged-in user can bind someone else's key to their own agent and get it in plaintext. Versions through 4.1.0-rc.4 are affected.",
+"publisher": "cve.now",
+"vendors": [
+"Yunion"
+],
+"products": "Cloudpods",
+"technique": "credential-theft",
+"cve": "CVE-2026-162302",
+"ghsa": "",
+"cvss": 6.0,
+"status": "reported",
+"url": "https://cve.now/CVE-2026-162302",
+"source_name": "cve.now",
+"aiid": null,
+"note": "Cited from a CVE mirror page; the vendor advisory was not read.",
+"id": "2026-12-30/2026-12-29-cloudpods-mcp-agent-lets-a-user-obtain-another-u",
 "added": "2026-12-30"
 },
 {
