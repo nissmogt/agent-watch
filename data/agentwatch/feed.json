@@ -328,29 +328,6 @@
 "date": "2026-12-29",
 "track": "vuln",
 "severity": "critical",
-"title": "Cohere's Terrarium Python sandbox can be escaped through ctypes",
-"summary": "Terrarium's Pyodide sandbox does not block ctypes, letting sandboxed code call into the runtime and execute JavaScript in the host Node.js process. Versions through 1.0.1 are affected, and the archived, unmaintained project has no fix.",
-"publisher": "VulnCheck",
-"vendors": [
-"Cohere"
-],
-"products": "cohere-terrarium through 1.0.1",
-"technique": "sandbox-escape",
-"cve": "CVE-2026-61522",
-"ghsa": "",
-"cvss": 9.3,
-"status": "confirmed",
-"url": "https://www.vulncheck.com/advisories/cohere-terrarium-through-1.0.1-sandbox-escape-via-unrestricted-ctypes-module",
-"source_name": "VulnCheck",
-"aiid": null,
-"note": "Credited to Cyera research, which may have been public earlier; the CVE and advisory are dated 29 Dec.",
-"id": "2026-12-31/2026-12-29-cohere-s-terrarium-python-sandbox-can-be-escaped",
-"added": "2026-12-31"
-},
-{
-"date": "2026-12-29",
-"track": "vuln",
-"severity": "critical",
 "title": "Rasa can write attacker-named files when pulling a model from a model server",
 "summary": "Filenames in model server responses are not sanitized, so whoever controls or intercepts those responses can write outside the model directory, which could lead to code execution. Applies to setups that pull from a configured model server.",
 "publisher": "cve.now",
@@ -652,7 +629,7 @@
 "summary": "Model observation and thought text is placed unescaped into code passed to exec(). Prompt-injection content on screen, in web pages or in documents can make the model break out of the string and run Python with the agent's privileges. Versions through 1.1.9 are listed as affected.",
 "publisher": "cvefeed.io",
 "vendors": [
-"AstronRPA"
+"iFlytek"
 ],
 "products": "AstronRPA (astronverse-cua) through 1.1.9",
 "technique": "prompt-injection",

@@ -3,33 +3,12 @@
  "run_at": "2026-12-31T18:10:00-08:00",
  "window_from": "2026-12-29",
  "window_to": "2026-12-31",
- "title": "Langfuse dataset mappings can run code in the shared worker, one of four critical AI-tool CVEs",
- "summary": "Four critical CVEs hit AI tooling: code execution through Langfuse dataset mappings, account takeover in LibreChat, a sandbox escape from the ARTEX agent framework's shared browser, and a ctypes escape from Cohere's Terrarium sandbox. Spain's Interior Ministry announced an arrest over the DGT traffic authority cyberattack with signs an offensive AI tool was used, and Lupovis described a suspected AI coding agent moving from ActiveMQ into Alfresco (both high, reported). New York said six AI companies registered as its RAISE Act takes effect.",
- "sources_note": "Read: cve.now 30 Dec archive (all pages), 29 Dec archive page 1 of 27, its feed and December index; cvebrief.com 30-31 Dec; VulnCheck and cvefeed.io advisory pages; Junglewise; Trail of Bits, HiddenLayer, JFrog research lists; CSA Labs daily 30 Dec; AI Incident Database home page and records 1909 and 1919-1926 (none in scope); OECD AIM (one record); BleepingComputer; Spain Interior Ministry; Lupovis; UK AISI, US CAISI, METR, Apollo, Irregular, Palisade, Epoch, Scale, FAR.AI, Vals, Cisco Foundation AI (stale page), Redwood, Transluce, SecureBio, AI Evaluator Forum, EU AI Office, Frontier Model Forum, MLCommons, Partnership on AI, OWASP GenAI, AIUC, Gray Swan, Lakera, Noma, Zenity, Lasso, Promptfoo, arXiv abstracts (partial; arxiv.org rate-limited most of the run). Searched only: GitHub Advisory Database (no advisory page read; vuln items cite CVE mirror and VulnCheck pages, and repository advisories for ARTEX, Pullfrog, LibreChat and Skyphone may predate the window), OSV.dev, NVD, GitLab, huntr, Snyk, cve.day, vulnerable.now, most vuln-list research labs, AIAAIC, MITRE ATLAS, AVID, Anthropic, OpenAI, Google and Microsoft threat intelligence, CISA, Wired, The Record, SecurityWeek, 404 Media, Japan, Korea and Singapore AISIs, vendor release pages, AVERI, Mindgard, Patronus, Haize, SaferAI, California legislature. Not reached: cve.now 29 Dec pages 2-27 and its 31 Dec archive, several The Hacker News articles (Gemini code theft, Anthropic intrusion attempts, HaloPSA), Google DeepMind cryptanalysis-safeguards post, two HiddenLayer posts, Goodfire research index, NY1 and CSA 31 Dec digest. Left out: DefCode preprint (read only on an unofficial arXiv mirror), Google Gemini code theft and Anthropic intrusion attempts (no AI use in the attack stated on pages read), Coupler.io (first published 24 Dec), Vals Wrapped 2026 (undated page).",
+ "title": "Langfuse dataset mappings can run code in the shared worker, one of three critical AI-tool CVEs",
+ "summary": "Three critical CVEs hit AI tooling: code execution through Langfuse dataset mappings, account takeover in LibreChat, and a sandbox escape from the ARTEX agent framework's shared browser. Spain's Interior Ministry announced an arrest over the DGT traffic authority cyberattack with signs an offensive AI tool was used, and Lupovis described a suspected AI coding agent moving from ActiveMQ into Alfresco (both high, reported). New York said six AI companies registered as its RAISE Act takes effect.",
+ "sources_note": "Read: cve.now 30 Dec archive (all pages), 29 Dec archive page 1 of 27, its feed and December index; cvebrief.com 30-31 Dec; VulnCheck and cvefeed.io advisory pages; Junglewise; Trail of Bits, HiddenLayer, JFrog research lists; CSA Labs daily 30 Dec; AI Incident Database home page and records 1909 and 1919-1926 (none in scope); OECD AIM (one record); BleepingComputer; Spain Interior Ministry; Lupovis; UK AISI, US CAISI, METR, Apollo, Irregular, Palisade, Epoch, Scale, FAR.AI, Vals, Cisco Foundation AI (stale page), Redwood, Transluce, SecureBio, AI Evaluator Forum, EU AI Office, Frontier Model Forum, MLCommons, Partnership on AI, OWASP GenAI, AIUC, Gray Swan, Lakera, Noma, Zenity, Lasso, Promptfoo, arXiv abstracts (partial; arxiv.org rate-limited most of the run). Searched only: GitHub Advisory Database (no advisory page read; vuln items cite CVE mirror and VulnCheck pages, and repository advisories for ARTEX, Pullfrog, LibreChat and Skyphone may predate the window), OSV.dev, NVD, GitLab, huntr, Snyk, cve.day, vulnerable.now, most vuln-list research labs, AIAAIC, MITRE ATLAS, AVID, Anthropic, OpenAI, Google and Microsoft threat intelligence, CISA, Wired, The Record, SecurityWeek, 404 Media, Japan, Korea and Singapore AISIs, vendor release pages, AVERI, Mindgard, Patronus, Haize, SaferAI, California legislature. Not reached: cve.now 29 Dec pages 2-27 and its 31 Dec archive, several The Hacker News articles (Gemini code theft, Anthropic intrusion attempts, HaloPSA), Google DeepMind cryptanalysis-safeguards post, two HiddenLayer posts, Goodfire research index, NY1 and CSA 31 Dec digest. Left out: DefCode preprint (read only on an unofficial arXiv mirror), Google Gemini code theft and Anthropic intrusion attempts (no AI use in the attack stated on pages read), Coupler.io (first published 24 Dec), Vals Wrapped 2026 (undated page). Also left out: Cohere Terrarium ctypes escape (CVE-2026-61522), whose VulnCheck advisory is dated 29 Dec but which Cyera described publicly in August.",
  "backfill": false,
  "aiid_checked_to": 1926,
  "items": [
-  {
-   "date": "2026-12-29",
-   "track": "vuln",
-   "severity": "critical",
-   "title": "Cohere's Terrarium Python sandbox can be escaped through ctypes",
-   "summary": "Terrarium's Pyodide sandbox does not block ctypes, letting sandboxed code call into the runtime and execute JavaScript in the host Node.js process. Versions through 1.0.1 are affected, and the archived, unmaintained project has no fix.",
-   "publisher": "VulnCheck",
-   "vendors": [
-    "Cohere"
-   ],
-   "products": "cohere-terrarium through 1.0.1",
-   "technique": "sandbox-escape",
-   "cve": "CVE-2026-61522",
-   "ghsa": "",
-   "cvss": 9.3,
-   "status": "confirmed",
-   "url": "https://www.vulncheck.com/advisories/cohere-terrarium-through-1.0.1-sandbox-escape-via-unrestricted-ctypes-module",
-   "source_name": "VulnCheck",
-   "aiid": null,
-   "note": "Credited to Cyera research, which may have been public earlier; the CVE and advisory are dated 29 Dec."
-  },
   {
    "date": "2026-12-30",
    "track": "vuln",
@@ -206,7 +185,7 @@
    "summary": "Model observation and thought text is placed unescaped into code passed to exec(). Prompt-injection content on screen, in web pages or in documents can make the model break out of the string and run Python with the agent's privileges. Versions through 1.1.9 are listed as affected.",
    "publisher": "cvefeed.io",
    "vendors": [
-    "AstronRPA"
+    "iFlytek"
    ],
    "products": "AstronRPA (astronverse-cua) through 1.1.9",
    "technique": "prompt-injection",
