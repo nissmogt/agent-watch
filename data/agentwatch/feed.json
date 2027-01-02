@@ -6,7 +6,7 @@
 "track": "vuln",
 "severity": "critical",
 "title": "Data-Analysis-Agent lets anyone register an MCP server and run commands",
-"summary": "Versions before 1.7.2 accept stdio MCP server registrations without credentials, and a malicious BROWSER environment variable then runs shell commands as the application user. A separate server-side request forgery in the same release range is tracked as CVE-2026-163974.",
+"summary": "Versions before 1.7.2 accept stdio MCP server registrations without credentials, and a malicious BROWSER environment variable then runs shell commands as the application user.",
 "publisher": "cvefeed.io",
 "vendors": [
 "Zafer-liu"
@@ -91,7 +91,7 @@
 "url": "https://cve.day/CVE-2026-163527",
 "source_name": "cve.day",
 "aiid": null,
-"note": "Related missing-auth records include CVE-2026-163532.",
+"note": "",
 "id": "2027-01-01/2026-12-31-monai-label-listens-on-all-interfaces-with-authe",
 "added": "2027-01-01"
 },
@@ -426,27 +426,6 @@
 },
 {
 "date": "2026-12-30",
-"track": "incident",
-"severity": "critical",
-"title": "Spanish police report signs of an offensive AI tool in the traffic authority cyberattack",
-"summary": "Spain's Interior Ministry said the Guardia Civil arrested a suspect in Barcelona on December 29 over the cyberattack on the DGT traffic authority. Investigators found indications that he used an offensive AI tool able to automate several attack phases and run many operations at once, and they are not ruling out his involvement in other recent attacks.",
-"publisher": "Spain Ministry of the Interior",
-"vendors": [],
-"products": "DGT systems (target); AI tool not named",
-"technique": "ai-assisted-intrusion",
-"cve": "",
-"ghsa": "",
-"cvss": null,
-"status": "reported",
-"url": "https://www.interior.gob.es/opencms/ca/detalle/articulo/La-Guardia-Civil-detiene-en-Barcelona-al-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT/",
-"source_name": "Ministerio del Interior",
-"aiid": null,
-"note": "Source is in Spanish. The tool is not named, the allegations are untested in court, and the attack itself was detected on December 18.",
-"id": "2027-01-01/2026-12-30-spanish-police-report-signs-of-an-offensive-ai-t",
-"added": "2027-01-01"
-},
-{
-"date": "2026-12-30",
 "track": "vuln",
 "severity": "critical",
 "title": "Langfuse worker flaw lets a dataset editor run code and reach other tenants' data",
@@ -470,10 +449,31 @@
 },
 {
 "date": "2026-12-30",
+"track": "incident",
+"severity": "high",
+"title": "Spanish police report signs of an offensive AI tool in the traffic authority cyberattack",
+"summary": "Spain's Interior Ministry said the Guardia Civil arrested a suspect in Barcelona on December 29 over the cyberattack on the DGT traffic authority. Investigators found indications that he used an offensive AI tool able to automate several attack phases and run many operations at once, and they are not ruling out his involvement in other recent attacks.",
+"publisher": "Spain Ministry of the Interior",
+"vendors": [],
+"products": "DGT systems (target); AI tool not named",
+"technique": "ai-assisted-intrusion",
+"cve": "",
+"ghsa": "",
+"cvss": null,
+"status": "reported",
+"url": "https://www.interior.gob.es/opencms/ca/detalle/articulo/La-Guardia-Civil-detiene-en-Barcelona-al-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT/",
+"source_name": "Ministerio del Interior",
+"aiid": null,
+"note": "Source is in Spanish. The tool is not named, the allegations are untested in court, and the attack itself was detected on December 18. Rated high rather than critical because the ministry reports only indications of AI tool use.",
+"id": "2027-01-01/2026-12-30-spanish-police-report-signs-of-an-offensive-ai-t",
+"added": "2027-01-01"
+},
+{
+"date": "2026-12-30",
 "track": "vuln",
 "severity": "high",
 "title": "Mage AI version control API lets any logged-in user run OS commands",
-"summary": "Tenable reports that a policy override grants access even when the role check fails, and the command reaches a shell unescaped. Tenable lists no fix at publication. A companion path traversal in platform mode is CVE-2026-162368.",
+"summary": "Tenable reports that a policy override grants access even when the role check fails, and the command reaches a shell unescaped. Tenable lists no fix at publication.",
 "publisher": "Tenable",
 "vendors": [
 "Mage AI"
