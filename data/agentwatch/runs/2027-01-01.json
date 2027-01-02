@@ -83,7 +83,7 @@
    "url": "https://www.interior.gob.es/opencms/ca/detalle/articulo/La-Guardia-Civil-detiene-en-Barcelona-al-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT/",
    "source_name": "Ministerio del Interior",
    "aiid": null,
-   "note": "Source is in Spanish. The tool is not named, the allegations are untested in court, and the attack itself was detected on December 18. Rated high rather than critical because the ministry reports only indications of AI tool use."
+   "note": "Source is in Spanish. The tool is not named, the allegations are untested in court. Rated high rather than critical because the ministry reports only indications of AI tool use."
   },
   {
    "date": "2026-12-30",
@@ -642,7 +642,7 @@
    "date": "2027-01-01",
    "track": "evaluator",
    "severity": "info",
-   "title": "AI labs meet first White House accord deadline for outside safety auditors",
+   "title": "OpenAI, Anthropic and Meta reportedly meet White House accord deadline for outside safety auditors",
    "summary": "Semafor, citing Jay Clayton, reported that OpenAI, Anthropic and Meta brought in independent safety auditors by the 31 December deadline in the voluntary White House accord. Reviewers check whether safeguards monitoring advanced models work, report to company board committees, and need not publish findings. Meta's auditor was not identified. OpenAI had earlier named Apollo Research, METR, Transluce and Goodfire as evaluators, and Anthropic had worked with METR.",
    "publisher": "The Defiant",
    "vendors": [
